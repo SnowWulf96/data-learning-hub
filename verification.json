@@ -1,0 +1,155 @@
+{
+  "courses": [
+    {
+      "slug": "python-basics",
+      "lessons": 32,
+      "modules": 11,
+      "nodeTests": 5,
+      "executionChecks": 125,
+      "sourceHash": "ec82f18b259939e2367d59094ea99500d89d1b5f46b8fd320967fa23cb4d4518",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "powershell-basics",
+      "lessons": 24,
+      "modules": 8,
+      "nodeTests": 8,
+      "executionChecks": 99,
+      "sourceHash": "754c7f316bf23f9623798f3d04a5e4da0089fa2dbdeadb28735438f68df7ffe6",
+      "status": "passed",
+      "runtime": "native PowerShell 7"
+    },
+    {
+      "slug": "sql-basics",
+      "lessons": 30,
+      "modules": 9,
+      "nodeTests": 8,
+      "executionChecks": 130,
+      "sourceHash": "6d4b9bdc067eb72281b5eceee7c3e1d426aaa96e092e167b95c94e7cbd470659",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "database-design",
+      "lessons": 30,
+      "modules": 10,
+      "nodeTests": 8,
+      "executionChecks": 128,
+      "sourceHash": "556af747b8433445ba730a6fb3b41748589ea0b9d9069b35a11832eebee6abc7",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "systems-and-tooling",
+      "lessons": 27,
+      "modules": 9,
+      "nodeTests": 8,
+      "executionChecks": 116,
+      "sourceHash": "89a7c6957405f751ee7ab844fb30d99eb1ebf34bd897975ceb5c62c042b3ed0a",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "data-engineering-basics",
+      "lessons": 32,
+      "modules": 10,
+      "nodeTests": 7,
+      "executionChecks": 125,
+      "sourceHash": "c82cdc31151e0c911add4a246084c557182bfb57d2dfbf6653b9ab93c40aca32",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "sql-performance-tuning",
+      "lessons": 24,
+      "modules": 8,
+      "nodeTests": 8,
+      "executionChecks": 98,
+      "sourceHash": "018df24116c376ffcd3702ee0d629152c624aca6bbafe265bcbab1848c6a5f3a",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "database-operations",
+      "lessons": 32,
+      "modules": 8,
+      "nodeTests": 8,
+      "executionChecks": 131,
+      "sourceHash": "084ebc95848b38d344f8cb443d58181b98641ed5942969944a8a07b668a3160d",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "security-and-governance",
+      "lessons": 24,
+      "modules": 8,
+      "nodeTests": 8,
+      "executionChecks": 107,
+      "sourceHash": "6616c73c3405eb95e665ee6f1c42a147bfc1609c1e2d1eb6e91a076b9a5d17ef",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "troubleshooting-and-delivery",
+      "lessons": 27,
+      "modules": 9,
+      "nodeTests": 8,
+      "executionChecks": 116,
+      "sourceHash": "75c897ebf379c6b40da1cf6c78a8cf919c32e258ee1aa6c24f9b2ea5e23a8d08",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "data-analysis-basics",
+      "lessons": 25,
+      "modules": 8,
+      "nodeTests": 8,
+      "executionChecks": 108,
+      "sourceHash": "2d0117598da604a39a8aff097c990f7c42a7872960ff093106e97d4d22c8b20b",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "powerbi-basics",
+      "lessons": 30,
+      "modules": 10,
+      "nodeTests": 8,
+      "executionChecks": 128,
+      "sourceHash": "cf0e6fb8b0c06c93584841c87a4804521ad7947a47c33435315db396081bd8e1",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "devops-platform-engineering",
+      "lessons": 36,
+      "modules": 9,
+      "nodeTests": 8,
+      "executionChecks": 152,
+      "sourceHash": "8b56585a204c20c2f59e0bf2eed2449601ce17e3dfc789ed7af4fa3d8ed69988",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "databricks-engineering",
+      "lessons": 27,
+      "modules": 9,
+      "nodeTests": 8,
+      "executionChecks": 116,
+      "sourceHash": "b82b7d719fc901133d8b892eedabbd788ceb7a2e82935d7471533024b2bc94af",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    },
+    {
+      "slug": "apis-and-integration",
+      "lessons": 31,
+      "modules": 10,
+      "nodeTests": 8,
+      "executionChecks": 132,
+      "sourceHash": "da7fb62980c1699b3c2f8ec1585d2c8487bb984a41c378cc6c364f517efd2aa8",
+      "status": "passed",
+      "runtime": "Pyodide 0.27.7"
+    }
+  ],
+  "missing": []
+}

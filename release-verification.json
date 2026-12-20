@@ -1,0 +1,326 @@
+{
+  "checkedAt": "2026-12-20T14:04:24.262Z",
+  "courses": 15,
+  "lessonRoutes": 431,
+  "executionChecks": 1811,
+  "courseEngineTests": 116,
+  "hubTests": 3,
+  "browserRoutes": [
+    {
+      "slug": "python-basics",
+      "routes": 32,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "powershell-basics",
+      "routes": 24,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "sql-basics",
+      "routes": 30,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "database-design",
+      "routes": 30,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "systems-and-tooling",
+      "routes": 27,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "data-engineering-basics",
+      "routes": 32,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "sql-performance-tuning",
+      "routes": 24,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "database-operations",
+      "routes": 32,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "security-and-governance",
+      "routes": 24,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "troubleshooting-and-delivery",
+      "routes": 27,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "data-analysis-basics",
+      "routes": 25,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "powerbi-basics",
+      "routes": 30,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "devops-platform-engineering",
+      "routes": 36,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "databricks-engineering",
+      "routes": 27,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    },
+    {
+      "slug": "apis-and-integration",
+      "routes": 31,
+      "status": "passed",
+      "checkedControls": [
+        "exercise editor",
+        "worked solution",
+        "quiz choices",
+        "completion control"
+      ]
+    }
+  ],
+  "liveAssets": {
+    "checked": 168,
+    "matched": 168
+  },
+  "primarySourceLinks": {
+    "checked": 274,
+    "resolved": 273,
+    "unverified": [
+      {
+        "url": "https://www.gnu.org/software/bash/manual/bash.html",
+        "label": "Bash exit status",
+        "courses": [
+          "systems-and-tooling",
+          "systems-and-tooling"
+        ],
+        "status": 403,
+        "finalUrl": "https://www.gnu.org/software/bash/manual/bash.html"
+      }
+    ]
+  },
+  "deployments": [
+    {
+      "repository": "python-basics",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "f574dad",
+      "run": 50633465662,
+      "url": "https://github.com/SnowWulf96/python-basics/actions/runs/50633465662"
+    },
+    {
+      "repository": "powershell-basics",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "809af5f",
+      "run": 50633474718,
+      "url": "https://github.com/SnowWulf96/powershell-basics/actions/runs/50633474718"
+    },
+    {
+      "repository": "sql-basics",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "72fb61f",
+      "run": 50633477366,
+      "url": "https://github.com/SnowWulf96/sql-basics/actions/runs/50633477366"
+    },
+    {
+      "repository": "database-design",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "742a01a",
+      "run": 50633480929,
+      "url": "https://github.com/SnowWulf96/database-design/actions/runs/50633480929"
+    },
+    {
+      "repository": "systems-and-tooling",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "0c5ae81",
+      "run": 50633985654,
+      "url": "https://github.com/SnowWulf96/systems-and-tooling/actions/runs/50633985654"
+    },
+    {
+      "repository": "data-engineering-basics",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "bade7a5",
+      "run": 50633483076,
+      "url": "https://github.com/SnowWulf96/data-engineering-basics/actions/runs/50633483076"
+    },
+    {
+      "repository": "sql-performance-tuning",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "51d47da",
+      "run": 50633492613,
+      "url": "https://github.com/SnowWulf96/sql-performance-tuning/actions/runs/50633492613"
+    },
+    {
+      "repository": "database-operations",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "4a2d4a6",
+      "run": 50633495606,
+      "url": "https://github.com/SnowWulf96/database-operations/actions/runs/50633495606"
+    },
+    {
+      "repository": "security-and-governance",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "1ee193a",
+      "run": 50633498938,
+      "url": "https://github.com/SnowWulf96/security-and-governance/actions/runs/50633498938"
+    },
+    {
+      "repository": "troubleshooting-and-delivery",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "a6baa48",
+      "run": 50633502101,
+      "url": "https://github.com/SnowWulf96/troubleshooting-and-delivery/actions/runs/50633502101"
+    },
+    {
+      "repository": "data-analysis-basics",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "6e5035a",
+      "run": 50633507482,
+      "url": "https://github.com/SnowWulf96/data-analysis-basics/actions/runs/50633507482"
+    },
+    {
+      "repository": "powerbi-basics",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "109ec99",
+      "run": 50633513840,
+      "url": "https://github.com/SnowWulf96/powerbi-basics/actions/runs/50633513840"
+    },
+    {
+      "repository": "devops-platform-engineering",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "cf1975e",
+      "run": 50633518469,
+      "url": "https://github.com/SnowWulf96/devops-platform-engineering/actions/runs/50633518469"
+    },
+    {
+      "repository": "databricks-engineering",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "89869b4",
+      "run": 50633522289,
+      "url": "https://github.com/SnowWulf96/databricks-engineering/actions/runs/50633522289"
+    },
+    {
+      "repository": "apis-and-integration",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "43c1aac",
+      "run": 50633526059,
+      "url": "https://github.com/SnowWulf96/apis-and-integration/actions/runs/50633526059"
+    },
+    {
+      "repository": "data-learning-hub",
+      "status": "completed",
+      "conclusion": "success",
+      "revision": "3d48745",
+      "run": 50634011644,
+      "url": "https://github.com/SnowWulf96/data-learning-hub/actions/runs/50634011644"
+    }
+  ],
+  "externalPlatformLabsExecuted": false
+}

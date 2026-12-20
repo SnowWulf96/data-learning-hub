@@ -33,3 +33,5 @@ The generated catalog.js is committed so this repository builds independently of
 node scripts/check-library.mjs --strict checks all sibling courses. Use Python 3, or set PYODIDE_MODULE to a local pinned Pyodide module for browser-runtime checks; PowerShell checks require pwsh. The combined verification.json records actual results. External vendor labs are separately labelled and not claimed executed by these checks.
 
 All progress is browser-local. Hub progress totals include only valid completed lesson IDs for each course.
+
+The release passed 1,811 execution checks and 119 course/hub tests. All 431 published lesson routes and 168 deployed assets were checked. See [REVIEW.md](REVIEW.md) and [release-verification.json](release-verification.json) for findings, deployment records, reference-link results, and verification limits.

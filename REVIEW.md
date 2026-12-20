@@ -25,3 +25,13 @@ Automated checks establish the stated sample contracts, not correctness of every
 External Power BI DAX/M, PostgreSQL administration/procedure, cloud, Terraform, Kubernetes, Helm, Argo, and Databricks labs were not executed against those services. Browser activities are bounded local models, with tool requirements and platform limits stated in each external lab. No cloud infrastructure was provisioned by these checks.
 
 Progress is browser-local and does not sync between devices. Browser execution needs the pinned runtime download. Course repositories include their checks and recorded verification results so later content changes can be rechecked.
+
+## Published-site verification
+
+All 16 repositories' GitHub Actions checks and Pages deployments succeeded. All 168 deployed static assets matched the checked local builds, allowing only line-ending differences. Every one of the 431 live lesson routes was opened in the browser and checked for its heading, exercise editor, worked solution, quiz choices, and completion control. No route failed those checks. This does not imply that every possible UI interaction or learner program was tested.
+
+The live hub displayed all 15 course links, six paths, valid local progress, working category filters, and PowerBI/Power BI search matching. It reported no browser console errors in the final check.
+
+The link audit checked 274 distinct primary reference URLs. Two outdated Git and Docker links were corrected, leaving 273 successful HTTP 200 responses. The canonical GNU Bash manual returned HTTP 403 to automated requests and remains explicitly unverified by that check.
+
+The recorded evidence is in [release-verification.json](release-verification.json). External vendor labs remain outside executed verification, as described above.

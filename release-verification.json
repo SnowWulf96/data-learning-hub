@@ -1,326 +1,194 @@
 {
-  "checkedAt": "2026-12-20T14:04:24.262Z",
-  "courses": 15,
-  "lessonRoutes": 431,
-  "executionChecks": 1811,
-  "courseEngineTests": 116,
+  "checkedAt": "2026-12-23T13:41:49.507Z",
+  "courses": 21,
+  "lessonRoutes": 546,
+  "conceptGuides": 409,
+  "executionChecks": 2182,
+  "courseEngineTests": 211,
   "hubTests": 3,
   "browserRoutes": [
     {
       "slug": "python-basics",
-      "routes": 32,
+      "lessons": 34,
+      "guides": 39,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "powershell-basics",
-      "routes": 24,
+      "lessons": 24,
+      "guides": 20,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "sql-basics",
-      "routes": 30,
+      "lessons": 32,
+      "guides": 23,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "database-design",
-      "routes": 30,
+      "lessons": 30,
+      "guides": 18,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "systems-and-tooling",
-      "routes": 27,
+      "lessons": 27,
+      "guides": 16,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "data-engineering-basics",
-      "routes": 32,
+      "lessons": 32,
+      "guides": 20,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "sql-performance-tuning",
-      "routes": 24,
+      "lessons": 24,
+      "guides": 16,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "database-operations",
-      "routes": 32,
+      "lessons": 32,
+      "guides": 19,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "security-and-governance",
-      "routes": 24,
+      "lessons": 24,
+      "guides": 16,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "troubleshooting-and-delivery",
-      "routes": 27,
+      "lessons": 27,
+      "guides": 15,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "data-analysis-basics",
-      "routes": 25,
+      "lessons": 26,
+      "guides": 21,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "powerbi-basics",
-      "routes": 30,
+      "lessons": 30,
+      "guides": 19,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "devops-platform-engineering",
-      "routes": 36,
+      "lessons": 38,
+      "guides": 23,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "databricks-engineering",
-      "routes": 27,
+      "lessons": 27,
+      "guides": 17,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     },
     {
       "slug": "apis-and-integration",
-      "routes": 31,
+      "lessons": 31,
+      "guides": 19,
       "status": "passed",
-      "checkedControls": [
-        "exercise editor",
-        "worked solution",
-        "quiz choices",
-        "completion control"
-      ]
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
+    },
+    {
+      "slug": "active-directory-administration",
+      "lessons": 18,
+      "guides": 18,
+      "status": "passed",
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
+    },
+    {
+      "slug": "microsoft-365-administration",
+      "lessons": 18,
+      "guides": 18,
+      "status": "passed",
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
+    },
+    {
+      "slug": "windows-cmd-basics",
+      "lessons": 18,
+      "guides": 18,
+      "status": "passed",
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
+    },
+    {
+      "slug": "networking-basics",
+      "lessons": 18,
+      "guides": 18,
+      "status": "passed",
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
+    },
+    {
+      "slug": "bash-scripting",
+      "lessons": 18,
+      "guides": 18,
+      "status": "passed",
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
+    },
+    {
+      "slug": "git-version-control",
+      "lessons": 18,
+      "guides": 18,
+      "status": "passed",
+      "scope": "Heading, exercise controls, hub link, guide reading/return links, 390px mobile overflow; home/learn/reference/progress navigation"
     }
   ],
-  "liveAssets": {
-    "checked": 168,
-    "matched": 168
+  "secondaryCourseRoutes": 84,
+  "mobileViewport": {
+    "width": 390,
+    "height": 844
   },
+  "browserInteractionChecks": [
+    "Edited Python practice code and output survive a guide return",
+    "Program input survives a guide return",
+    "Kilometers prompt/input/result order",
+    "Wrong case response blocks completion",
+    "Correct checked case response enables completion",
+    "Changing a passed case response invalidates completion",
+    "Case completion persists after reload",
+    "Hub has 21 course cards and seven collapsed learning paths",
+    "Hub f-string search links to its own concept guide"
+  ],
   "primarySourceLinks": {
-    "checked": 274,
-    "resolved": 273,
-    "unverified": [
-      {
-        "url": "https://www.gnu.org/software/bash/manual/bash.html",
-        "label": "Bash exit status",
-        "courses": [
-          "systems-and-tooling",
-          "systems-and-tooling"
-        ],
-        "status": 403,
-        "finalUrl": "https://www.gnu.org/software/bash/manual/bash.html"
-      }
-    ]
+    "checked": 517,
+    "resolved": 517,
+    "unverified": []
   },
-  "deployments": [
-    {
-      "repository": "python-basics",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "f574dad",
-      "run": 50633465662,
-      "url": "https://github.com/SnowWulf96/python-basics/actions/runs/50633465662"
-    },
-    {
-      "repository": "powershell-basics",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "809af5f",
-      "run": 50633474718,
-      "url": "https://github.com/SnowWulf96/powershell-basics/actions/runs/50633474718"
-    },
-    {
-      "repository": "sql-basics",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "72fb61f",
-      "run": 50633477366,
-      "url": "https://github.com/SnowWulf96/sql-basics/actions/runs/50633477366"
-    },
-    {
-      "repository": "database-design",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "742a01a",
-      "run": 50633480929,
-      "url": "https://github.com/SnowWulf96/database-design/actions/runs/50633480929"
-    },
-    {
-      "repository": "systems-and-tooling",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "0c5ae81",
-      "run": 50633985654,
-      "url": "https://github.com/SnowWulf96/systems-and-tooling/actions/runs/50633985654"
-    },
-    {
-      "repository": "data-engineering-basics",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "bade7a5",
-      "run": 50633483076,
-      "url": "https://github.com/SnowWulf96/data-engineering-basics/actions/runs/50633483076"
-    },
-    {
-      "repository": "sql-performance-tuning",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "51d47da",
-      "run": 50633492613,
-      "url": "https://github.com/SnowWulf96/sql-performance-tuning/actions/runs/50633492613"
-    },
-    {
-      "repository": "database-operations",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "4a2d4a6",
-      "run": 50633495606,
-      "url": "https://github.com/SnowWulf96/database-operations/actions/runs/50633495606"
-    },
-    {
-      "repository": "security-and-governance",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "1ee193a",
-      "run": 50633498938,
-      "url": "https://github.com/SnowWulf96/security-and-governance/actions/runs/50633498938"
-    },
-    {
-      "repository": "troubleshooting-and-delivery",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "a6baa48",
-      "run": 50633502101,
-      "url": "https://github.com/SnowWulf96/troubleshooting-and-delivery/actions/runs/50633502101"
-    },
-    {
-      "repository": "data-analysis-basics",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "6e5035a",
-      "run": 50633507482,
-      "url": "https://github.com/SnowWulf96/data-analysis-basics/actions/runs/50633507482"
-    },
-    {
-      "repository": "powerbi-basics",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "109ec99",
-      "run": 50633513840,
-      "url": "https://github.com/SnowWulf96/powerbi-basics/actions/runs/50633513840"
-    },
-    {
-      "repository": "devops-platform-engineering",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "cf1975e",
-      "run": 50633518469,
-      "url": "https://github.com/SnowWulf96/devops-platform-engineering/actions/runs/50633518469"
-    },
-    {
-      "repository": "databricks-engineering",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "89869b4",
-      "run": 50633522289,
-      "url": "https://github.com/SnowWulf96/databricks-engineering/actions/runs/50633522289"
-    },
-    {
-      "repository": "apis-and-integration",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "43c1aac",
-      "run": 50633526059,
-      "url": "https://github.com/SnowWulf96/apis-and-integration/actions/runs/50633526059"
-    },
-    {
-      "repository": "data-learning-hub",
-      "status": "completed",
-      "conclusion": "success",
-      "revision": "3d48745",
-      "run": 50634011644,
-      "url": "https://github.com/SnowWulf96/data-learning-hub/actions/runs/50634011644"
-    }
-  ],
-  "externalPlatformLabsExecuted": false
+  "nativeLabs": {
+    "checked": 39,
+    "passed": 39,
+    "scope": "17 Bash scripts, 10 CMD examples, 12 read-only Git examples in disposable local folders"
+  },
+  "editorial": {
+    "maxMainExplanationWords": 202,
+    "spelling": "No flags from official codespell typo dictionary across lesson and guide prose; manual technical review also performed",
+    "missingGuides": [],
+    "longExplanations": []
+  },
+  "externalPlatformLabsExecuted": false,
+  "publication": {
+    "status": "pending"
+  }
 }

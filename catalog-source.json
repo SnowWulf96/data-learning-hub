@@ -1,0 +1,25 @@
+{
+  "slugs": [
+    "python-basics",
+    "powershell-basics",
+    "sql-basics",
+    "database-design",
+    "systems-and-tooling",
+    "data-engineering-basics",
+    "sql-performance-tuning",
+    "database-operations",
+    "security-and-governance",
+    "troubleshooting-and-delivery",
+    "data-analysis-basics",
+    "powerbi-basics",
+    "devops-platform-engineering",
+    "databricks-engineering",
+    "apis-and-integration",
+    "active-directory-administration",
+    "microsoft-365-administration",
+    "windows-cmd-basics",
+    "networking-basics",
+    "bash-scripting",
+    "git-version-control"
+  ]
+}

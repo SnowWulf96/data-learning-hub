@@ -1,0 +1,175 @@
+{
+  "courses": [
+    {
+      "slug": "python-basics",
+      "lessons": 34,
+      "guides": 39,
+      "maxMainExplanationWords": 177,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "powershell-basics",
+      "lessons": 24,
+      "guides": 20,
+      "maxMainExplanationWords": 109,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "sql-basics",
+      "lessons": 32,
+      "guides": 23,
+      "maxMainExplanationWords": 153,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "database-design",
+      "lessons": 30,
+      "guides": 18,
+      "maxMainExplanationWords": 130,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "systems-and-tooling",
+      "lessons": 27,
+      "guides": 16,
+      "maxMainExplanationWords": 152,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "data-engineering-basics",
+      "lessons": 32,
+      "guides": 20,
+      "maxMainExplanationWords": 161,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "sql-performance-tuning",
+      "lessons": 24,
+      "guides": 16,
+      "maxMainExplanationWords": 163,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "database-operations",
+      "lessons": 32,
+      "guides": 19,
+      "maxMainExplanationWords": 151,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "security-and-governance",
+      "lessons": 24,
+      "guides": 16,
+      "maxMainExplanationWords": 161,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "troubleshooting-and-delivery",
+      "lessons": 27,
+      "guides": 15,
+      "maxMainExplanationWords": 121,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "data-analysis-basics",
+      "lessons": 26,
+      "guides": 21,
+      "maxMainExplanationWords": 170,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "powerbi-basics",
+      "lessons": 30,
+      "guides": 19,
+      "maxMainExplanationWords": 202,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "devops-platform-engineering",
+      "lessons": 38,
+      "guides": 23,
+      "maxMainExplanationWords": 122,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "databricks-engineering",
+      "lessons": 27,
+      "guides": 17,
+      "maxMainExplanationWords": 110,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "apis-and-integration",
+      "lessons": 31,
+      "guides": 19,
+      "maxMainExplanationWords": 107,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "active-directory-administration",
+      "lessons": 18,
+      "guides": 18,
+      "maxMainExplanationWords": 89,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "microsoft-365-administration",
+      "lessons": 18,
+      "guides": 18,
+      "maxMainExplanationWords": 89,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "windows-cmd-basics",
+      "lessons": 18,
+      "guides": 18,
+      "maxMainExplanationWords": 89,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "networking-basics",
+      "lessons": 18,
+      "guides": 18,
+      "maxMainExplanationWords": 91,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "bash-scripting",
+      "lessons": 18,
+      "guides": 18,
+      "maxMainExplanationWords": 90,
+      "missingGuides": [],
+      "longExplanations": []
+    },
+    {
+      "slug": "git-version-control",
+      "lessons": 18,
+      "guides": 18,
+      "maxMainExplanationWords": 92,
+      "missingGuides": [],
+      "longExplanations": []
+    }
+  ],
+  "lessonTotal": 546,
+  "guideTotal": 409,
+  "spellingFindings": []
+}

@@ -1,8 +1,8 @@
-# Data Learning Library
+# Learning library
 
-**[Open the central hub](https://snowwulf96.github.io/data-learning-hub/)**
+**[Open the learning hub](https://snowwulf96.github.io/data-learning-hub/)**
 
-A connected learning library for data engineering, database administration, analytics, and platform work. Search topics, choose a route, or open a course directly. Each course has its own repository and Pages site.
+21 courses, 546 focused lessons, and 409 concept guides for data engineering, DBA, analysis, DevOps, platform work, and IT support. Definitions are linked from lessons rather than expanded into walls of text. Search covers guide and lesson titles.
 
 | Course | Website | Repository |
 | --- | --- | --- |
@@ -21,17 +21,21 @@ A connected learning library for data engineering, database administration, anal
 | DevOps & Platform Engineering | [Learn](https://snowwulf96.github.io/devops-platform-engineering/) | [Source](https://github.com/SnowWulf96/devops-platform-engineering) |
 | Databricks & Lakehouse Engineering | [Learn](https://snowwulf96.github.io/databricks-engineering/) | [Source](https://github.com/SnowWulf96/databricks-engineering) |
 | APIs & Integration | [Learn](https://snowwulf96.github.io/apis-and-integration/) | [Source](https://github.com/SnowWulf96/apis-and-integration) |
+| Active Directory Administration | [Learn](https://snowwulf96.github.io/active-directory-administration/) | [Source](https://github.com/SnowWulf96/active-directory-administration) |
+| Microsoft 365 Administration | [Learn](https://snowwulf96.github.io/microsoft-365-administration/) | [Source](https://github.com/SnowWulf96/microsoft-365-administration) |
+| Windows CMD | [Learn](https://snowwulf96.github.io/windows-cmd-basics/) | [Source](https://github.com/SnowWulf96/windows-cmd-basics) |
+| Networking Foundations | [Learn](https://snowwulf96.github.io/networking-basics/) | [Source](https://github.com/SnowWulf96/networking-basics) |
+| Bash Scripting | [Learn](https://snowwulf96.github.io/bash-scripting/) | [Source](https://github.com/SnowWulf96/bash-scripting) |
+| Git & Version Control | [Learn](https://snowwulf96.github.io/git-version-control/) | [Source](https://github.com/SnowWulf96/git-version-control) |
 
-Suggested routes: Starting from zero, Data engineer, Database administrator, Data analyst, Script and automate, Platform and DevOps. Prerequisites are recommendations, not locked gates.
+Learning paths: Starting from zero, Data engineer, Database administrator, Data analyst, Script and automate, Platform and DevOps, IT service desk. Prerequisites are recommendations. The hub has category filters and expandable paths; the old topic index and topic-chip list were removed.
 
-## Build
+## Review and limits
 
-The generated catalog.js is committed so this repository builds independently of sibling repositories. To refresh it in the full workspace, run node scripts/catalog.mjs. Then run npm test and npm run build. No npm dependencies are required.
+The recorded run passed 2182 curriculum checks and 211 course tests, plus the hub checks. See [REVIEW.md](REVIEW.md), [COVERAGE.md](COVERAGE.md), [verification.json](verification.json), and [release-verification.json](release-verification.json). No cloud or directory infrastructure was provisioned. External platform labs are documented separately from browser and native checks.
 
-## Verification
+## Rebuild
 
-node scripts/check-library.mjs --strict checks all sibling courses. Use Python 3, or set PYODIDE_MODULE to a local pinned Pyodide module for browser-runtime checks; PowerShell checks require pwsh. The combined verification.json records actual results. External vendor labs are separately labelled and not claimed executed by these checks.
+The generated catalog.js is committed so this repository builds independently. In the full sibling workspace, run node scripts/catalog.mjs to refresh it and node scripts/check-library.mjs --strict to check the courses. Then run npm test and npm run build in this repository.
 
-All progress is browser-local. Hub progress totals include only valid completed lesson IDs for each course.
-
-The release passed 1,811 execution checks and 119 course/hub tests. All 431 published lesson routes and 168 deployed assets were checked. See [REVIEW.md](REVIEW.md) and [release-verification.json](release-verification.json) for findings, deployment records, reference-link results, and verification limits.
+Progress stays in the browser and does not sync across devices. Clearing browser storage clears progress.

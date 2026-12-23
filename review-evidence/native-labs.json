@@ -1,0 +1,236 @@
+[
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-variables-quoting",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-pipes-status",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-loops-safe-scripts",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-interpreters",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-paths",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-files",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-streams",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-status-tests",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-condition-syntax",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-positional-arguments",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-command-substitution",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-read-lines",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-arrays",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-functions",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-globs-regex",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-text-tools",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "bash-scripting",
+    "lesson": "bash-cleanup",
+    "status": "passed",
+    "scope": "Bash syntax and execution with fictional inputs"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-variables-redirection",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-read-diagnostics",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-set-environment",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-batch-files",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-if-tests",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-for-loops",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-for-f-text",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-arguments-call",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-delayed-expansion",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "windows-cmd-basics",
+    "lesson": "cmd-streams",
+    "status": "passed",
+    "scope": "CMD in an isolated practice folder; prompt FOR syntax adapted to batch percent escaping where needed"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-local-states",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-branches-remotes",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-repository-config",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-diff-staging",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-focused-commits",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-head-detached",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-conflict-resolution",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-upstream-integration",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-remote-auth",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-tags-releases",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-stash",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  },
+  {
+    "course": "git-version-control",
+    "lesson": "git-line-endings",
+    "status": "passed",
+    "scope": "Read-only Git examples in a temporary local repository; no remote authentication or writes"
+  }
+]

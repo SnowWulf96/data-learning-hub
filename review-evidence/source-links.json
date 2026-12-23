@@ -1,0 +1,5335 @@
+[
+  {
+    "url": "https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations",
+    "label": "Division and floor division: / and //",
+    "courses": [
+      "python-basics",
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/reference/expressions.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/functions.html#int",
+    "label": "Expression and data type",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/builtins/functions.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/functions.html#print",
+    "label": "Program, function, and calling a function",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/builtins/functions.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "label": "Strings and quotation marks",
+    "courses": [
+      "python-basics",
+      "python-basics",
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/introduction.html"
+  },
+  {
+    "url": "https://www.python.org/about/gettingstarted/",
+    "label": "Python beginner guide",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.python.org/about/gettingstarted/"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/",
+    "label": "Python tutorial",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "url": "https://docs.python.org/3/library/",
+    "label": "Python standard library",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator",
+    "label": "Variable, assignment, and value",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/introduction.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals",
+    "label": "f-strings versus ordinary strings",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/inputoutput.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/errors.html#syntax-errors",
+    "label": "Comments and syntax errors",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/errors.html"
+  },
+  {
+    "url": "https://docs.python.org/3/reference/expressions.html#the-power-operator",
+    "label": "Powers and calculation order",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/reference/expressions.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/stdtypes.html#comparisons",
+    "label": "Booleans, comparisons, and conditions",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/builtins/stdtypes.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/functions.html#input",
+    "label": "Input prompts and reading nested calls from the inside out",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/builtins/functions.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/introduction.html#lists",
+    "label": "Lists, items, and mutability",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/introduction.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/string.html#format-specification-mini-language",
+    "label": "Formatting a number with :.2f",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/string.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/stdtypes.html#truth-value-testing",
+    "label": "and, or, not, and truthiness",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/builtins/stdtypes.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+    "label": "Dictionaries, keys, and values",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/datastructures.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists",
+    "label": "Calling a method: value.method(arguments)",
+    "courses": [
+      "python-basics",
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/datastructures.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences",
+    "label": "Tuples, sets, and unique values",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/datastructures.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/errors.html",
+    "label": "Exceptions, try, except, and finally",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/errors.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements",
+    "label": "Indentation, blocks, and branches",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/controlflow.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+    "label": "Loops, iteration, and range",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/controlflow.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#default-argument-values",
+    "label": "Defaults, scope, and local names",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/controlflow.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files",
+    "label": "Paths, file modes, and context managers",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/inputoutput.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/stdtypes.html#string-methods",
+    "label": "Chaining methods means using the returned value",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/builtins/stdtypes.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions",
+    "label": "List comprehensions and filtering",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/datastructures.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/modules.html",
+    "label": "Modules, imports, and the standard library",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/modules.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/csv.html",
+    "label": "CSV, delimiters, and quoted fields",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+    "label": "Parameters, arguments, and function definitions",
+    "courses": [
+      "python-basics",
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/controlflow.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries",
+    "label": "Bound SQL parameters and placeholders",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/sqlite3.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/functions.html#zip",
+    "label": "zip, enumerate, and records",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/builtins/functions.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/json.html",
+    "label": "JSON, parsing, and serialising",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/sqlite3.html#how-to-use-the-connection-context-manager",
+    "label": "Transactions, commit, rollback, and atomic",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/sqlite3.html"
+  },
+  {
+    "url": "https://docs.python.org/3/howto/logging.html",
+    "label": "Logging, severity, and diagnostics",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/howto/logging.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/sqlite3.html#tutorial",
+    "label": "Database connections, cursors, and query results",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/sqlite3.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command?view=powershell-7.5",
+    "label": "Get-Command",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command?view=powershell-7.5"
+  },
+  {
+    "url": "https://docs.python.org/3/library/argparse.html",
+    "label": "Command-line options, flags, and dry runs",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/argparse.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_variables?view=powershell-7.5",
+    "label": "Variables",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_variables?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules?view=powershell-7.5",
+    "label": "Quoting rules",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_arrays?view=powershell-7.5",
+    "label": "Arrays",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_arrays?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_hash_tables?view=powershell-7.5",
+    "label": "Hashtables",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_hash_tables?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/select-object?view=powershell-7.5",
+    "label": "Select-Object",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/select-object?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-member?view=powershell-7.5",
+    "label": "Get-Member",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-member?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/where-object?view=powershell-7.5",
+    "label": "Where-Object",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/where-object?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/measure-object?view=powershell-7.5",
+    "label": "Measure-Object",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/measure-object?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_comparison_operators?view=powershell-7.5",
+    "label": "Comparison operators",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_comparison_operators?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_switch?view=powershell-7.5",
+    "label": "switch",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_switch?view=powershell-7.5"
+  },
+  {
+    "url": "https://docs.python.org/3/reference/compound_stmts.html#the-while-statement",
+    "label": "while loops and updating a counter",
+    "courses": [
+      "python-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/reference/compound_stmts.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_output_streams?view=powershell-7.5",
+    "label": "Output streams",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_output_streams?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-content?view=powershell-7.5",
+    "label": "Get-Content",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-content?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.5",
+    "label": "Advanced function parameters",
+    "courses": [
+      "powershell-basics",
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_return?view=powershell-7.5",
+    "label": "return and pipeline output",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_return?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_foreach?view=powershell-7.5",
+    "label": "foreach",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_foreach?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_try_catch_finally?view=powershell-7.5",
+    "label": "try, catch, finally",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_try_catch_finally?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions?view=powershell-7.5",
+    "label": "Functions",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/import-csv?view=powershell-7.5",
+    "label": "Import-Csv",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/import-csv?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_splatting?view=powershell-7.5",
+    "label": "Splatting",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_splatting?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-json?view=powershell-7.5",
+    "label": "ConvertFrom-Json",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-json?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_modules?view=powershell-7.5",
+    "label": "Modules",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_modules?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-shouldprocess?view=powershell-7.5",
+    "label": "ShouldProcess and WhatIf",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-shouldprocess?view=powershell-7.5"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_variables",
+    "label": "Variables, types, and the dollar sign",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_variables?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_pipelines",
+    "label": "Pipelines and the current object $_",
+    "courses": [
+      "powershell-basics",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_pipelines?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_command_syntax",
+    "label": "Shell, command, cmdlet, and parameter",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_command_syntax?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_objects",
+    "label": "Objects, properties, and methods",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_objects?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_hash_tables",
+    "label": "Hashtables, keys, and values",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_hash_tables?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_arrays",
+    "label": "Arrays, indexes, and item counts",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_arrays?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules",
+    "label": "Single quotes and double quotes",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/format-table",
+    "label": "Formatting versus data",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/format-table?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions",
+    "label": "Functions, scope, and output",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_foreach",
+    "label": "Loops, foreach, and while",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_foreach?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_try_catch_finally",
+    "label": "Terminating errors and try/catch",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_try_catch_finally?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/measure-object",
+    "label": "Sort, group, and measure",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/measure-object?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_methods",
+    "label": "begin, process, and end blocks",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_methods?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_path_syntax",
+    "label": "Paths, literal paths, and working folders",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_path_syntax?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertto-json",
+    "label": "CSV and JSON",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertto-json?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters",
+    "label": "Parameter validation",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_output_streams",
+    "label": "Output streams and diagnostics",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_output_streams?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_splatting",
+    "label": "Scripts, splatting, and modules",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_splatting?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_comparison_operators",
+    "label": "Conditions and comparison operators",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_comparison_operators?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-shouldprocess",
+    "label": "WhatIf, ShouldProcess, and side effects",
+    "courses": [
+      "powershell-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-shouldprocess?view=powershell-7.6"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-union.html",
+    "label": "PostgreSQL combining queries",
+    "courses": [
+      "sql-basics",
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-union.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+    "label": "PostgreSQL joins tutorial",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/tutorial-join.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/functions-comparisons.html",
+    "label": "PostgreSQL comparisons and NULL",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/functions-comparisons.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/rules-materializedviews.html",
+    "label": "PostgreSQL materialized views",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/rules-materializedviews.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_select.html",
+    "label": "SQLite SELECT",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "data-engineering-basics",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_select.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_expr.html",
+    "label": "SQLite expressions and NULL",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_expr.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_aggfunc.html",
+    "label": "SQLite aggregate functions",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_aggfunc.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/sqlite3.html",
+    "label": "Python SQLite parameter binding",
+    "courses": [
+      "sql-basics",
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/sqlite3.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/sql-createprocedure.html",
+    "label": "PostgreSQL CREATE PROCEDURE",
+    "courses": [
+      "sql-basics",
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/sql-createprocedure.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/plpgsql-errors-and-messages.html",
+    "label": "PostgreSQL procedural errors",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/plpgsql-errors-and-messages.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/plpgsql-transactions.html",
+    "label": "PostgreSQL procedural transaction management",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/plpgsql-transactions.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/tutorial-table.html",
+    "label": "Tables, rows, columns, and SQL",
+    "courses": [
+      "sql-basics",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/tutorial-table.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_with.html",
+    "label": "SQLite WITH and recursion",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_with.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-select-lists.html",
+    "label": "Query, result, and projection",
+    "courses": [
+      "sql-basics",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-select-lists.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-WHERE",
+    "label": "Predicates, filtering, and WHERE",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_insert.html",
+    "label": "SQLite INSERT",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_insert.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/functions-comparison.html",
+    "label": "NULL and three-valued logic",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/functions-comparison.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_createview.html",
+    "label": "SQLite CREATE VIEW",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_createview.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/functions-conditional.html",
+    "label": "CASE and expressions",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/functions-conditional.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-order.html",
+    "label": "Ordering, limits, and ties",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-order.html"
+  },
+  {
+    "url": "https://www.sqlite.org/windowfunctions.html",
+    "label": "SQLite window functions",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "sql-performance-tuning",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/windowfunctions.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-GROUP",
+    "label": "Grain and double counting",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_update.html",
+    "label": "SQLite UPDATE",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_update.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_transaction.html",
+    "label": "SQLite transactions",
+    "courses": [
+      "sql-basics",
+      "sql-basics",
+      "sql-basics",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_transaction.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+    "label": "Denominators and weighted rates",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/functions-aggregate.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_delete.html",
+    "label": "SQLite DELETE",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_delete.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-JOIN",
+    "label": "Joins, matches, and cardinality",
+    "courses": [
+      "sql-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-with.html#QUERIES-WITH-RECURSIVE",
+    "label": "Recursion, anchor, and termination",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-with.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-TABLE-ALIASES",
+    "label": "Aliases and self joins",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/tutorial-agg.html",
+    "label": "Aggregations, GROUP BY, and HAVING",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/tutorial-agg.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/dml.html",
+    "label": "DML, constraints, and affected rows",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/dml.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/functions-subquery.html",
+    "label": "EXISTS, NOT EXISTS, and anti joins",
+    "courses": [
+      "sql-basics",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/functions-subquery.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/sql-expressions.html#SQL-SYNTAX-SCALAR-SUBQUERIES",
+    "label": "Subqueries, scalar values, and correlation",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/sql-expressions.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-with.html",
+    "label": "CTEs and named query stages",
+    "courses": [
+      "sql-basics",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-with.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/sql-prepare.html",
+    "label": "Parameters and binding",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/sql-prepare.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "label": "Transactions, commit, rollback, and atomicity",
+    "courses": [
+      "sql-basics",
+      "data-engineering-basics",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/tutorial-transactions.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/xproc.html",
+    "label": "Stored procedures and server-side execution",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/xproc.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+    "label": "Window functions, partitions, and frames",
+    "courses": [
+      "sql-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/tutorial-window.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/functions-window.html",
+    "label": "Ranking and LAG",
+    "courses": [
+      "sql-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/functions-window.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_createtable.html",
+    "label": "SQLite table definitions",
+    "courses": [
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_createtable.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "label": "PostgreSQL constraint concepts",
+    "courses": [
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "data-engineering-basics",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+  },
+  {
+    "url": "https://www.sqlite.org/stricttables.html",
+    "label": "SQLite STRICT tables",
+    "courses": [
+      "database-design",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/stricttables.html"
+  },
+  {
+    "url": "https://www.sqlite.org/foreignkeys.html",
+    "label": "SQLite foreign keys",
+    "courses": [
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/foreignkeys.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-basics.html",
+    "label": "Grain and data contracts",
+    "courses": [
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-basics.html"
+  },
+  {
+    "url": "https://www.sqlite.org/withoutrowid.html",
+    "label": "SQLite rowid and composite-key tables",
+    "courses": [
+      "database-design",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/withoutrowid.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-default.html",
+    "label": "NULL, required fields, and defaults",
+    "courses": [
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-default.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-PRIMARY-KEYS",
+    "label": "Keys, uniqueness, and identity",
+    "courses": [
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+  },
+  {
+    "url": "https://cs186berkeley.net/notes/note13/",
+    "label": "Berkeley: relational design and dependencies",
+    "courses": [
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://cs186berkeley.net/notes/note13/"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-FK",
+    "label": "Cardinality, optionality, and relationships",
+    "courses": [
+      "database-design",
+      "database-design",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-UNIQUE-CONSTRAINTS",
+    "label": "Natural, surrogate, and composite keys",
+    "courses": [
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/tutorial-fk.html",
+    "label": "Normalisation and update anomalies",
+    "courses": [
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/tutorial-fk.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/datatype-datetime.html",
+    "label": "History, effective dates, and versions",
+    "courses": [
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/datatype-datetime.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-alter.html",
+    "label": "DDL, migrations, and backfills",
+    "courses": [
+      "database-design",
+      "database-operations",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-alter.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/troubleshoot/microsoft-365/microsoft-365-apps/access/database-normalization-description",
+    "label": "Normalisation fundamentals",
+    "courses": [
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/previous-versions/troubleshoot/microsoft-365/microsoft-365-apps/access/database-normalization-description"
+  },
+  {
+    "url": "https://docs.python.org/3.12/library/os.html",
+    "label": "Process environment concepts",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3.12/library/os.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process",
+    "label": "Get-Process concepts",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process?view=powershell-7.6"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-overview",
+    "label": "DNS client concepts",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-overview"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/security/tls/transport-layer-security-protocol",
+    "label": "TLS overview",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/security/tls/transport-layer-security-protocol"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/sql-server-connection-pooling",
+    "label": "SQL Server connection pooling",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/sql-server-connection-pooling"
+  },
+  {
+    "url": "https://docs.kernel.org/accounting/psi.html",
+    "label": "Linux pressure stall information",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/accounting/psi.html"
+  },
+  {
+    "url": "https://docs.python.org/3.12/library/pathlib.html",
+    "label": "Pure and concrete paths",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3.12/library/pathlib.html"
+  },
+  {
+    "url": "https://www.sqlite.org/atomiccommit.html",
+    "label": "SQLite atomic commit",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/atomiccommit.html"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-diff",
+    "label": "git diff",
+    "courses": [
+      "systems-and-tooling",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-diff"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-add",
+    "label": "Git index and snapshots",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-add"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-merge",
+    "label": "git merge",
+    "courses": [
+      "systems-and-tooling",
+      "git-version-control",
+      "git-version-control",
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-merge"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-status",
+    "label": "git status",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-status"
+  },
+  {
+    "url": "https://docs.python.org/3.12/tutorial/venv.html",
+    "label": "Python virtual environments",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3.12/tutorial/venv.html"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-fetch",
+    "label": "git fetch",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-fetch"
+  },
+  {
+    "url": "https://docs.python.org/3.12/library/shlex.html",
+    "label": "POSIX-style lexical analysis",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3.12/library/shlex.html"
+  },
+  {
+    "url": "https://semver.org/",
+    "label": "Version ordering concepts",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://semver.org/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/networking-overview",
+    "label": "Windows network troubleshooting overview",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/networking-overview"
+  },
+  {
+    "url": "https://git-scm.com/docs/gitignore",
+    "label": "gitignore",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/gitignore"
+  },
+  {
+    "url": "https://docs.docker.com/engine/containers/resource_constraints/",
+    "label": "Container resource constraints",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/engine/containers/resource_constraints/"
+  },
+  {
+    "url": "https://git-scm.com/docs/gitrevisions",
+    "label": "Git revisions and history",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/gitrevisions"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_altertable.html",
+    "label": "SQLite schema changes",
+    "courses": [
+      "database-design",
+      "database-design",
+      "database-design"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_altertable.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/processes-and-threads",
+    "label": "Programs, processes, services, and exit status",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows/win32/procthread/processes-and-threads"
+  },
+  {
+    "url": "https://docs.docker.com/engine/network/port-publishing/",
+    "label": "Publishing ports",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/engine/network/port-publishing/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/file-security-and-access-rights",
+    "label": "Paths, working directories, and permissions",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows/win32/fileio/file-security-and-access-rights"
+  },
+  {
+    "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+    "label": "Pull requests",
+    "courses": [
+      "systems-and-tooling",
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.github.com/en/pull-requests/reference/pull-requests"
+  },
+  {
+    "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+    "label": "Container concepts",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/learn/content/what-is-a-container/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows/win32/memory/about-memory-management",
+    "label": "CPU, RAM, disk, and I/O",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows/win32/memory/about-memory-management"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/wal-intro.html",
+    "label": "Caches, working sets, and durability",
+    "courses": [
+      "systems-and-tooling",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/wal-intro.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ssl-tcp.html",
+    "label": "TLS, authentication, and authorisation",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ssl-tcp.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables",
+    "label": "Configuration, environment, and precedence",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables?view=powershell-7.6"
+  },
+  {
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+    "label": "Git working tree, staging area, and commit",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/runtime-config-connection.html",
+    "label": "Connections, pools, and timeouts",
+    "courses": [
+      "systems-and-tooling",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/runtime-config-connection.html"
+  },
+  {
+    "url": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes",
+    "label": "Remotes, fetch, pull, push, and pull requests",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion",
+    "label": "Medallion architecture",
+    "courses": [
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "databricks-engineering",
+      "databricks-engineering",
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/runtime-config-logging.html",
+    "label": "Runbooks and layered diagnosis",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/runtime-config-logging.html"
+  },
+  {
+    "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+    "label": "Diffs, branches, merges, and history graphs",
+    "courses": [
+      "systems-and-tooling"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+    "label": "Star and snowflake models",
+    "courses": [
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-analysis-basics",
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema"
+  },
+  {
+    "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html",
+    "label": "Airflow DAG concepts",
+    "courses": [
+      "data-engineering-basics",
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "label": "SQL filtering, grouping, and joins",
+    "courses": [
+      "data-engineering-basics",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/",
+    "label": "Data engineering, sources, and consumers",
+    "courses": [
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/databases/database-get-started"
+  },
+  {
+    "url": "https://parquet.apache.org/docs/overview/",
+    "label": "CSV, JSON, Parquet, and columnar storage",
+    "courses": [
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://parquet.apache.org/docs/overview/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl",
+    "label": "ETL, ELT, and transformations",
+    "courses": [
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design#filter-and-paginate-data",
+    "label": "Pagination, cursors, and checkpoints",
+    "courses": [
+      "data-engineering-basics",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+  },
+  {
+    "url": "https://spark.apache.org/docs/latest/streaming/index.html",
+    "label": "Spark streaming concepts",
+    "courses": [
+      "data-engineering-basics",
+      "data-engineering-basics",
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://spark.apache.org/docs/latest/streaming/index.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema#slowly-changing-dimensions",
+    "label": "Slowly changing dimensions: SCD Type 1 and Type 2",
+    "courses": [
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry",
+    "label": "Retries, backoff, and transient failures",
+    "courses": [
+      "data-engineering-basics",
+      "troubleshooting-and-delivery",
+      "apis-and-integration",
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry"
+  },
+  {
+    "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html",
+    "label": "Backfills and logical intervals",
+    "courses": [
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/using-explain.html",
+    "label": "PostgreSQL EXPLAIN",
+    "courses": [
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/using-explain.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/data-factory/concepts-change-data-capture",
+    "label": "Incremental loads, watermarks, and CDC",
+    "courses": [
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/data-factory/concepts-change-data-capture"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/sql/t-sql/statements/set-statistics-io-transact-sql",
+    "label": "SQL Server logical reads",
+    "courses": [
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/sql/t-sql/statements/set-statistics-io-transact-sql?view=sql-server-ver17"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply",
+    "label": "Idempotency and safe reruns",
+    "courses": [
+      "data-engineering-basics",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/asynchronous-request-reply"
+  },
+  {
+    "url": "https://www.sqlite.org/eqp.html",
+    "label": "SQLite EXPLAIN QUERY PLAN",
+    "courses": [
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/eqp.html"
+  },
+  {
+    "url": "https://tiswww.case.edu/php/chet/bash/bashref.html",
+    "label": "Bash exit status",
+    "courses": [
+      "systems-and-tooling",
+      "systems-and-tooling",
+      "systems-and-tooling",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting",
+      "bash-scripting"
+    ],
+    "status": 200,
+    "finalUrl": "https://tiswww.case.edu/php/chet/bash/bashref.html"
+  },
+  {
+    "url": "https://www.sqlite.org/queryplanner.html",
+    "label": "SQLite query planning",
+    "courses": [
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/queryplanner.html"
+  },
+  {
+    "url": "https://www.sqlite.org/optoverview.html",
+    "label": "SQLite optimizer overview",
+    "courses": [
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/optoverview.html"
+  },
+  {
+    "url": "https://www.sqlite.org/expridx.html",
+    "label": "Indexes on expressions",
+    "courses": [
+      "sql-performance-tuning",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/expridx.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/performance-tips.html",
+    "label": "Performance tuning and semantic equivalence",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/performance-tips.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/indexes-intro.html",
+    "label": "Indexes and selectivity",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/indexes-intro.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/indexes-expressional.html",
+    "label": "Sargability and half-open ranges",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/indexes-expressional.html"
+  },
+  {
+    "url": "https://www.sqlite.org/partialindex.html",
+    "label": "Partial indexes",
+    "courses": [
+      "sql-performance-tuning",
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/partialindex.html"
+  },
+  {
+    "url": "https://www.sqlite.org/rowvalue.html",
+    "label": "Row values and scrolling queries",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/rowvalue.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_analyze.html",
+    "label": "SQLite statistics and ANALYZE",
+    "courses": [
+      "sql-performance-tuning",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_analyze.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/indexes-multicolumn.html",
+    "label": "Composite indexes and leading columns",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/indexes-multicolumn.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/indexes-index-only-scans.html",
+    "label": "Covering indexes and table lookups",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/indexes-index-only-scans.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/indexes-partial.html",
+    "label": "Partial and expression indexes",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/indexes-partial.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/indexes-ordering.html",
+    "label": "Temporary sorts and top-N ordering",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/indexes-ordering.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/queries-limit.html",
+    "label": "Keyset versus offset pagination",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/queries-limit.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/planner-stats.html",
+    "label": "Statistics, estimates, and skew",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/planner-stats.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/indexes-examine.html",
+    "label": "Workload budgets and evidence-based proposals",
+    "courses": [
+      "sql-performance-tuning"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/indexes-examine.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/storage.html",
+    "label": "PostgreSQL physical storage",
+    "courses": [
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/storage.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/storage-page-layout.html",
+    "label": "PostgreSQL page layout",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/storage-page-layout.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/runtime-config-resource.html",
+    "label": "PostgreSQL memory and resource settings",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/runtime-config-resource.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/monitoring-stats.html",
+    "label": "PostgreSQL activity and statistics",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/monitoring-stats.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/sql-begin.html",
+    "label": "PostgreSQL transaction blocks",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/sql-begin.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+    "label": "PostgreSQL explicit locks and deadlocks",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/explicit-locking.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/routine-vacuuming.html",
+    "label": "PostgreSQL routine vacuuming",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/routine-vacuuming.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/backup.html",
+    "label": "PostgreSQL backup approaches",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/backup.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/continuous-archiving.html",
+    "label": "PostgreSQL continuous archiving and PITR",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/continuous-archiving.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/high-availability.html",
+    "label": "PostgreSQL availability and replication",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/high-availability.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "label": "PostgreSQL isolation levels",
+    "courses": [
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/transaction-iso.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/warm-standby.html",
+    "label": "PostgreSQL standby servers",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/warm-standby.html"
+  },
+  {
+    "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/dimension-surrogate-key/",
+    "label": "Dimension surrogate keys",
+    "courses": [
+      "data-engineering-basics",
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/dimension-surrogate-key/"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/server-start.html",
+    "label": "PostgreSQL server startup",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/server-start.html"
+  },
+  {
+    "url": "https://www.kimballgroup.com/2008/11/fact-tables/",
+    "label": "Fact table patterns",
+    "courses": [
+      "data-engineering-basics",
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.kimballgroup.com/2008/11/fact-tables/"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/config-setting.html",
+    "label": "PostgreSQL server configuration",
+    "courses": [
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/config-setting.html"
+  },
+  {
+    "url": "https://www.sqlite.org/lockingv3.html",
+    "label": "SQLite rollback-mode locking",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lockingv3.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/client-authentication.html",
+    "label": "PostgreSQL client authentication",
+    "courses": [
+      "database-operations",
+      "database-operations",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/client-authentication.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-priv.html",
+    "label": "PostgreSQL privileges",
+    "courses": [
+      "database-operations",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-priv.html"
+  },
+  {
+    "url": "https://www.sqlite.org/backup.html",
+    "label": "SQLite backup API",
+    "courses": [
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/backup.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/upgrading.html",
+    "label": "PostgreSQL upgrades",
+    "courses": [
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/upgrading.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/sql-reindex.html",
+    "label": "PostgreSQL REINDEX",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/sql-reindex.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/sql-altertable.html",
+    "label": "PostgreSQL ALTER TABLE",
+    "courses": [
+      "database-operations",
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/sql-altertable.html"
+  },
+  {
+    "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-2/",
+    "label": "Type 2 dimensions",
+    "courses": [
+      "data-engineering-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-2/"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/diskusage.html",
+    "label": "PostgreSQL disk usage",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/diskusage.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/query-path.html",
+    "label": "Parse, bind, plan, and execute",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/query-path.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/sql-savepoint.html",
+    "label": "Autocommit, commit, rollback, and savepoints",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/sql-savepoint.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/different-replication-solutions.html",
+    "label": "RPO and RTO",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/different-replication-solutions.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/purview/data-classification-overview",
+    "label": "Microsoft Purview classification concepts",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/purview/data-classification-overview"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+    "label": "OWASP authorization guidance",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/warm-standby.html#SYNCHRONOUS-REPLICATION",
+    "label": "Synchronous versus asynchronous acknowledgements",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/warm-standby.html"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html",
+    "label": "OWASP transport-layer security",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/warm-standby-failover.html",
+    "label": "Failover, fencing, and disaster recovery",
+    "courses": [
+      "database-operations"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/warm-standby-failover.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/purview/retention",
+    "label": "Microsoft retention concepts",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/purview/retention"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+    "label": "PostgreSQL row-security policies",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/purview/data-governance-classic-lineage-user-guide",
+    "label": "Microsoft data lineage concepts",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/purview/data-gov-classic-lineage-user-guide"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+    "label": "OWASP secrets management",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+    "label": "OWASP authentication guidance",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+    "label": "OWASP logging guidance",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/user-manag.html",
+    "label": "RBAC and least privilege",
+    "courses": [
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/user-manag.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/security/compass/incident-response-overview",
+    "label": "Microsoft incident operations",
+    "courses": [
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-security-operations-incidents"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+    "label": "OWASP threat modelling",
+    "courses": [
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/libpq-ssl.html",
+    "label": "TLS certificates, hostname checks, and trust",
+    "courses": [
+      "security-and-governance",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/libpq-ssl.html"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
+    "label": "OWASP protected storage",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/purview/data-governance-overview",
+    "label": "Lineage, ownership, and data contracts",
+    "courses": [
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/purview/data-governance-overview"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/User_Privacy_Protection_Cheat_Sheet.html",
+    "label": "OWASP user privacy protection",
+    "courses": [
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance",
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/User_Privacy_Protection_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/libpq-connect.html",
+    "label": "PostgreSQL connection parameters",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/libpq-connect.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/unittest.html",
+    "label": "Python unittest concepts",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/unittest.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/datetime.html",
+    "label": "Python timezone-aware datetimes",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/datetime.html"
+  },
+  {
+    "url": "https://docs.python.org/3/library/logging.html",
+    "label": "Python logging",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/logging.html"
+  },
+  {
+    "url": "https://docs.github.com/en/actions/tutorials/store-and-share-data",
+    "label": "GitHub workflow artifacts",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.github.com/en/actions/tutorials/store-and-share-data"
+  },
+  {
+    "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+    "label": "Google SRE monitoring",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://sre.google/sre-book/monitoring-distributed-systems/"
+  },
+  {
+    "url": "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/review-deployments",
+    "label": "GitHub deployment reviews",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/review-deployments"
+  },
+  {
+    "url": "https://sre.google/sre-book/effective-troubleshooting/",
+    "label": "Symptoms, causes, impact, and evidence",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://sre.google/sre-book/effective-troubleshooting/"
+  },
+  {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html",
+    "label": "Key custody and recovery dependencies",
+    "courses": [
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html"
+  },
+  {
+    "url": "https://sre.google/workbook/postmortem-culture/",
+    "label": "Google SRE postmortem practice",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://sre.google/workbook/postmortem-culture/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+    "label": "Schema drift and contracts",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "apis-and-integration",
+      "apis-and-integration",
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+    "label": "Unit, integration, and end-to-end tests",
+    "courses": [
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dotnet/core/testing/"
+  },
+  {
+    "url": "https://sre.google/sre-book/postmortem-culture/",
+    "label": "Runbooks, incident roles, and postmortems",
+    "courses": [
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://sre.google/sre-book/postmortem-culture/"
+  },
+  {
+    "url": "https://sre.google/workbook/implementing-slos/",
+    "label": "Reconciliation, freshness, and completeness",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://sre.google/workbook/implementing-slos/"
+  },
+  {
+    "url": "https://opentelemetry.io/docs/specs/otel/logs/data-model/",
+    "label": "OpenTelemetry log data model",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery",
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://opentelemetry.io/docs/specs/otel/logs/data-model/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+    "label": "Stable identities, duplicates, and versions",
+    "courses": [
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing"
+  },
+  {
+    "url": "https://sre.google/workbook/canarying-releases/",
+    "label": "Configuration validation and release gates",
+    "courses": [
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://sre.google/workbook/canarying-releases/"
+  },
+  {
+    "url": "https://docs.python.org/3/library/statistics.html",
+    "label": "Python statistics functions",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/statistics.html"
+  },
+  {
+    "url": "https://opentelemetry.io/docs/concepts/signals/logs/",
+    "label": "Structured logs and correlation identifiers",
+    "courses": [
+      "troubleshooting-and-delivery"
+    ],
+    "status": 200,
+    "finalUrl": "https://opentelemetry.io/docs/concepts/signals/logs/"
+  },
+  {
+    "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/uncertaintyandhowwemeasureit",
+    "label": "ONS survey uncertainty",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/uncertaintyandhowwemeasureit"
+  },
+  {
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+    "label": "Incident containment, recovery, and explicit approval",
+    "courses": [
+      "security-and-governance"
+    ],
+    "status": 200,
+    "finalUrl": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "label": "NIST measures of location",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm"
+  },
+  {
+    "url": "https://www.sqlite.org/lang_datefunc.html",
+    "label": "SQLite date and time functions",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.sqlite.org/lang_datefunc.html"
+  },
+  {
+    "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+    "label": "Government Analysis Function chart guidance",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/"
+  },
+  {
+    "url": "https://slsa.dev/spec/v1.0/provenance",
+    "label": "Git revisions, artifacts, and provenance",
+    "courses": [
+      "troubleshooting-and-delivery",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://slsa.dev/spec/v1.0/provenance"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35h.htm",
+    "label": "NIST detection of outliers",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35h.htm"
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/excel/functions/xlookup-function",
+    "label": "Excel XLOOKUP",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://support.microsoft.com/en-us/excel/functions/xlookup-function"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri33.htm",
+    "label": "NIST experimental design",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri33.htm"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm",
+    "label": "NIST confidence intervals with known population variation",
+    "courses": [
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards",
+    "label": "Analytical questions, metrics, and KPIs",
+    "courses": [
+      "data-analysis-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards"
+  },
+  {
+    "url": "https://docs.python.org/3/library/math.html#math.isfinite",
+    "label": "Missing values, zero, and invalid numbers",
+    "courses": [
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/math.html"
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+    "label": "Create an Excel PivotTable",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data"
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/excel/switch-between-relative-absolute-and-mixed-references",
+    "label": "Excel reference types",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://support.microsoft.com/en-us/excel/switch-between-relative-absolute-and-mixed-references"
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/excel/functions/sumifs-function",
+    "label": "Excel SUMIFS",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://support.microsoft.com/en-us/excel/functions/sumifs-function"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section3/prc33.htm",
+    "label": "NIST comparison of proportions",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/prc/section3/prc33.htm"
+  },
+  {
+    "url": "https://docs.python.org/3/library/statistics.html#statistics.quantiles",
+    "label": "Quantiles, percentiles, and quartiles",
+    "courses": [
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/statistics.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a",
+    "label": "Charts, axes, and analytical stories",
+    "courses": [
+      "data-analysis-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualizations-overview"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+    "label": "NIST confidence limits for the mean",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/",
+    "label": "Grain, populations, numerators, and denominators",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview",
+    "label": "Power BI overview",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/dataflows/dataflows-introduction-self-service",
+    "label": "Reusable preparation with dataflows",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/transform-model/dataflows/dataflows-introduction-self-service"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data",
+    "label": "Data refresh",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powerquery-m/power-query-m-language-specification",
+    "label": "Power Query M specification",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powerquery-m/power-query-m-language-specification"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started",
+    "label": "Get started with Power BI Desktop",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-query/data-types",
+    "label": "Power Query data types",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-query/data-types"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm",
+    "label": "NIST distribution shape",
+    "courses": [
+      "data-analysis-basics",
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview",
+    "label": "Merge queries",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+    "label": "Variance, standard deviation, and samples",
+    "courses": [
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-query/power-query-query-parameters",
+    "label": "Power Query parameters",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-query/power-query-query-parameters"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-data-lineage",
+    "label": "Lineage view",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-data-lineage"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-query/power-query-folding",
+    "label": "Query evaluation and folding",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-query/query-folding-basics"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-relationships-understand",
+    "label": "Model relationships",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-relationships-understand"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-query/append-queries",
+    "label": "Append queries",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-query/append-queries"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive",
+    "label": "Active and inactive relationships",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/sumx-function-dax",
+    "label": "DAX SUMX",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/sumx-function-dax"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/dax-overview",
+    "label": "DAX context",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/dax-overview"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-calculations-options",
+    "label": "Calculation options",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-calculations-options"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/scatterp.htm",
+    "label": "Correlation, causation, and confounding",
+    "courses": [
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/eda/section3/scatterp.htm"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/divide-function-dax",
+    "label": "DAX DIVIDE",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/divide-function-dax"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/dax-operator-reference",
+    "label": "DAX comparison operators",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/dax-operator-reference"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/keepfilters-function-dax",
+    "label": "DAX KEEPFILTERS",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/keepfilters-function-dax"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/best-practices/dax-variables",
+    "label": "Use DAX variables",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/best-practices/dax-variables"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/removefilters-function-dax",
+    "label": "DAX REMOVEFILTERS",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/removefilters-function-dax"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-date-tables",
+    "label": "Set and use date tables",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-date-tables"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/distinctcount-function-dax",
+    "label": "DAX DISTINCTCOUNT",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/distinctcount-function-dax"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/sameperiodlastyear-function-dax",
+    "label": "DAX SAMEPERIODLASTYEAR",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/sameperiodlastyear-function-dax"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/guidance/model-date-tables",
+    "label": "Design date tables",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/guidance/model-date-tables"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/var-dax",
+    "label": "DAX VAR",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/var-dax"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports",
+    "label": "Create accessible reports",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-reports-visual-interactions",
+    "label": "Change visual interactions",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-reports-visual-interactions"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough",
+    "label": "Drillthrough in reports",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/data-integration/gateway/service-gateway-onprem",
+    "label": "On-premises data gateway",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/data-integration/gateway/service-gateway-onprem"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-configure",
+    "label": "Configure incremental refresh",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-configure"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-directquery-about",
+    "label": "DirectQuery considerations",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-directquery-about"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-composite-models",
+    "label": "Composite models",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-composite-models"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-roles-new-workspaces",
+    "label": "Workspace roles",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-roles-new-workspaces"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security",
+    "label": "Row-level security and workspace roles",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-object-level-security",
+    "label": "Object-level security",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/fabric/security/service-admin-object-level-security"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dax/calculate-function-dax",
+    "label": "DAX CALCULATE",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/dax/calculate-function-dax"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/performance-analyzer",
+    "label": "Performance Analyzer",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/create-reports/performance-analyzer"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/guidance/power-bi-optimization",
+    "label": "Power BI optimization guidance",
+    "courses": [
+      "powerbi-basics",
+      "powerbi-basics",
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/guidance/power-bi-optimization"
+  },
+  {
+    "url": "https://docs.docker.com/learn/content/how-image-layers-and-the-build-cache-work/",
+    "label": "Docker image layers and build cache",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/learn/content/how-image-layers-and-the-build-cache-work/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/power-bi/guidance/import-modeling-data-reduction",
+    "label": "Reduce model size",
+    "courses": [
+      "powerbi-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/power-bi/guidance/import-modeling-data-reduction"
+  },
+  {
+    "url": "https://docs.docker.com/reference/cli/docker/image/pull/",
+    "label": "Docker image references by digest",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/reference/cli/docker/image/pull/"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366.htm",
+    "label": "Distributions, frequency, and skew",
+    "courses": [
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366.htm"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+    "label": "Shared responsibility in the cloud",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
+    "label": "Availability zones",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview"
+  },
+  {
+    "url": "https://argo-cd.readthedocs.io/en/stable/core_concepts/",
+    "label": "Argo CD core concepts",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://argo-cd.readthedocs.io/en/stable/core_concepts/"
+  },
+  {
+    "url": "https://docs.docker.com/build/building/multi-stage/",
+    "label": "Docker multi-stage builds",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/build/building/multi-stage/"
+  },
+  {
+    "url": "https://docs.docker.com/engine/storage/volumes/",
+    "label": "Docker volumes",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/engine/storage/volumes/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+    "label": "Kubernetes persistent volumes",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+    "label": "Kubernetes Deployments",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+    "label": "Kubernetes Services",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/services-networking/service/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
+    "label": "Kubernetes resource requests and limits",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+    "label": "Kubernetes probes",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/services-networking/ingress/",
+    "label": "Kubernetes Ingress",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/services-networking/ingress/"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/state",
+    "label": "Terraform state",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/state"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/manage-sensitive-data",
+    "label": "Terraform sensitive data",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/manage-sensitive-data"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/resources/terraform-data",
+    "label": "Terraform built-in terraform_data",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/resources/terraform-data"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/providers",
+    "label": "Terraform providers",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/providers"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/data-sources",
+    "label": "Terraform data sources",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/data-sources"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/cli/commands/plan",
+    "label": "Terraform plan",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/cli/commands/plan"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/state/locking",
+    "label": "Terraform state locking",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/state/locking"
+  },
+  {
+    "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3.htm",
+    "label": "Experiments, randomisation, and A/B tests",
+    "courses": [
+      "data-analysis-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3.htm"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/modules",
+    "label": "Terraform modules",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/modules"
+  },
+  {
+    "url": "https://helm.sh/docs/topics/charts/",
+    "label": "Helm charts",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://helm.sh/docs/topics/charts/"
+  },
+  {
+    "url": "https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/",
+    "label": "Argo CD automated sync",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/meta-arguments/lifecycle",
+    "label": "Terraform lifecycle",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/meta-arguments/lifecycle"
+  },
+  {
+    "url": "https://argo-cd.readthedocs.io/en/stable/operator-manual/health/",
+    "label": "Argo CD health",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://argo-cd.readthedocs.io/en/stable/operator-manual/health/"
+  },
+  {
+    "url": "https://helm.sh/docs/helm/helm_template/",
+    "label": "Helm template",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://helm.sh/docs/helm/helm_template/"
+  },
+  {
+    "url": "https://helm.sh/docs/chart_template_guide/values_files/",
+    "label": "Helm values",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://helm.sh/docs/chart_template_guide/values_files/"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/import",
+    "label": "Terraform import",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/import"
+  },
+  {
+    "url": "https://helm.sh/docs/chart_best_practices/custom_resource_definitions/",
+    "label": "Helm CRD lifecycle",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://helm.sh/docs/chart_best_practices/custom_resource_definitions/"
+  },
+  {
+    "url": "https://helm.sh/docs/helm/helm_rollback/",
+    "label": "Helm rollback",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://helm.sh/docs/helm/helm_rollback/"
+  },
+  {
+    "url": "https://argo-workflows.readthedocs.io/en/latest/walk-through/dag/",
+    "label": "Argo Workflows DAGs",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://argo-workflows.readthedocs.io/en/latest/walk-through/dag/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/devops/what-is-devops",
+    "label": "DevOps, feedback, and ownership",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/devops/what-is-devops"
+  },
+  {
+    "url": "https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/",
+    "label": "Artifacts, registries, tags, digests, and provenance",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/learn/content/share-your-image-on-docker-hub/"
+  },
+  {
+    "url": "https://docs.docker.com/build/concepts/context/",
+    "label": "Images, layers, build context, and containers",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.docker.com/build/concepts/context/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+    "label": "Pods, Deployments, labels, and selectors",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/workloads/pods/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+    "label": "Readiness, liveness, and startup probes",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+  },
+  {
+    "url": "https://argo-workflows.readthedocs.io/en/latest/",
+    "label": "Argo Workflows, DAGs, parameters, and artifacts",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://argo-workflows.readthedocs.io/en/latest/"
+  },
+  {
+    "url": "https://opengitops.dev/",
+    "label": "CI, continuous delivery, deployment, and GitOps",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://opengitops.dev/"
+  },
+  {
+    "url": "https://spark.apache.org/docs/latest/rdd-programming-guide.html",
+    "label": "Spark transformations and actions",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://spark.apache.org/docs/latest/rdd-programming-guide.html"
+  },
+  {
+    "url": "https://argo-workflows.readthedocs.io/en/latest/retries/",
+    "label": "Argo Workflows retries",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://argo-workflows.readthedocs.io/en/latest/retries/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse/",
+    "label": "Databricks lakehouse concepts",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse/"
+  },
+  {
+    "url": "https://spark.apache.org/docs/latest/rdd-programming-guide.html#shuffle-operations",
+    "label": "Spark shuffle concepts",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://spark.apache.org/docs/latest/rdd-programming-guide.html"
+  },
+  {
+    "url": "https://argo-workflows.readthedocs.io/en/latest/walk-through/artifacts/",
+    "label": "Argo Workflows artifacts",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://argo-workflows.readthedocs.io/en/latest/walk-through/artifacts/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "label": "RBAC, workload identity, and secret references",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/security/secrets-good-practices/",
+    "label": "Kubernetes Secret practices",
+    "courses": [
+      "devops-platform-engineering",
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/security/secrets-good-practices/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/",
+    "label": "Unity Catalog objects",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/ldp/expectations",
+    "label": "Databricks data quality concepts",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/ldp/expectations"
+  },
+  {
+    "url": "https://docs.delta.io/delta-update/",
+    "label": "Delta update and merge",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.delta.io/delta-update/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/tables/",
+    "label": "Managed and external tables",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/tables/"
+  },
+  {
+    "url": "https://docs.delta.io/concurrency-control/",
+    "label": "Delta concurrency guarantees",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.delta.io/concurrency-control/"
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/architecture/controller/",
+    "label": "Desired state, controllers, and reconciliation",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://kubernetes.io/docs/concepts/architecture/controller/"
+  },
+  {
+    "url": "https://developer.hashicorp.com/terraform/language/syntax/configuration",
+    "label": "YAML, HCL, and declarative configuration",
+    "courses": [
+      "devops-platform-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.hashicorp.com/terraform/language/syntax/configuration"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/jobs/configure-task",
+    "label": "Databricks job task configuration",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/jobs/configure-task"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/checkpoints",
+    "label": "Structured Streaming checkpoints",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/checkpoints"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/jobs/",
+    "label": "Lakeflow Jobs concepts",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/jobs/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/manage-privileges/privileges",
+    "label": "Unity Catalog privileges",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/access-control/privileges-reference"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/delta/delta-change-data-feed",
+    "label": "Databricks change data feed",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/tables/features/change-data-feed"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/",
+    "label": "Auto Loader concepts",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/jobs/job-parameters",
+    "label": "Job parameters",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/jobs/job-parameters"
+  },
+  {
+    "url": "https://spark.apache.org/docs/latest/sql-performance-tuning.html",
+    "label": "Spark SQL performance tuning",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://spark.apache.org/docs/latest/sql-performance-tuning.html"
+  },
+  {
+    "url": "https://spark.apache.org/docs/latest/streaming/apis-on-dataframes-and-datasets.html",
+    "label": "Structured Streaming watermarks",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://spark.apache.org/docs/latest/streaming/apis-on-dataframes-and-datasets.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/",
+    "label": "Databricks delivery practices",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/deployment-modes",
+    "label": "Bundle deployment targets",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/deployment-modes"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/",
+    "label": "Declarative Automation Bundles",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/foreach",
+    "label": "foreachBatch guarantees",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/foreach"
+  },
+  {
+    "url": "https://docs.delta.io/delta-utility/",
+    "label": "Delta utilities and retention",
+    "courses": [
+      "databricks-engineering",
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.delta.io/delta-utility/"
+  },
+  {
+    "url": "https://spark.apache.org/docs/latest/cluster-overview.html",
+    "label": "Partitions, executors, and shuffles",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://spark.apache.org/docs/latest/cluster-overview.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/compute/sql-warehouse/",
+    "label": "SQL warehouse concepts",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/compute/sql-warehouse/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/workspace/",
+    "label": "Workspaces, compute, storage, and SQL warehouses",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/workspace/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/delta/clustering",
+    "label": "Liquid clustering",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/tables/clustering"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/optimizations/",
+    "label": "File layout, clustering, skew, and performance evidence",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/optimizations/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/tables/managed",
+    "label": "Managed tables, external tables, and volumes",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/tables/managed"
+  },
+  {
+    "url": "https://spark.apache.org/docs/latest/sql-programming-guide.html",
+    "label": "Spark, DataFrames, lazy plans, and actions",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://spark.apache.org/docs/latest/sql-programming-guide.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/",
+    "label": "Exactly-once claims and external effects",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/concepts"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+    "label": "HTTP messages",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+    "label": "HTTP overview",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+    "label": "HTTP status reference",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+  },
+  {
+    "url": "https://docs.python.org/3.12/library/urllib.parse.html",
+    "label": "URL parsing",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3.12/library/urllib.parse.html"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Type",
+    "label": "Content-Type",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Type"
+  },
+  {
+    "url": "https://docs.delta.io/latest/delta-update.html",
+    "label": "Schema enforcement, evolution, and MERGE",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.delta.io/delta-update/"
+  },
+  {
+    "url": "https://docs.delta.io/latest/delta-utility.html",
+    "label": "History, time travel, VACUUM, and backups",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.delta.io/delta-utility/"
+  },
+  {
+    "url": "https://docs.python.org/3.12/library/json.html",
+    "label": "Python JSON mapping",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3.12/library/json.html"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Authentication",
+    "label": "HTTP authentication",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Authentication"
+  },
+  {
+    "url": "https://docs.python.org/3.12/library/xml.html",
+    "label": "XML processing and security",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3.12/library/xml.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow",
+    "label": "Application OAuth client credentials",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow"
+  },
+  {
+    "url": "https://docs.delta.io/latest/delta-intro.html",
+    "label": "Delta tables, transaction logs, and ACID",
+    "courses": [
+      "databricks-engineering"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.delta.io/"
+  },
+  {
+    "url": "https://www.w3.org/TR/soap12-part1/",
+    "label": "SOAP 1.2 messaging framework",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.w3.org/TR/soap12-part1/"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After",
+    "label": "Retry-After",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2",
+    "label": "Idempotent methods",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "url": "https://www.w3.org/TR/wsdl/",
+    "label": "WSDL 1.1",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.w3.org/TR/wsdl/"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag",
+    "label": "ETag",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag"
+  },
+  {
+    "url": "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks",
+    "label": "Webhook delivery best practices",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks"
+  },
+  {
+    "url": "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries",
+    "label": "Webhook validation guidance",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-implementation",
+    "label": "API error and monitoring guidance",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-implementation"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview",
+    "label": "APIs, clients, servers, and SDKs",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL",
+    "label": "URLs, paths, query parameters, and encoding",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+    "label": "HTTP methods, headers, bodies, and status codes",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc6750.html",
+    "label": "Bearer token use",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc6750.html"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type",
+    "label": "JSON, XML, namespaces, and media types",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Type"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/graph/paging",
+    "label": "Microsoft Graph paging concepts",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/graph/paging"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication",
+    "label": "TLS, authentication, authorisation, and scopes",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Authentication"
+  },
+  {
+    "url": "https://www.w3.org/TR/wsdl20/",
+    "label": "WSDL and service contracts",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.w3.org/TR/wsdl20/"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc9457.html",
+    "label": "HTTP problem details",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc9457.html"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Retry-After",
+    "label": "Rate limits and Retry-After",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2",
+    "label": "Safe and idempotent methods",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/reset-passwords",
+    "label": "Official reading: Verify identity and authority separately",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/identity/reset-passwords?view=o365-worldwide"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health",
+    "label": "Official reading: Check service health and record a usable timeline",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "label": "REST, resources, representations, and statelessness",
+    "courses": [
+      "apis-and-integration",
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/understanding-the-active-directory-logical-model",
+    "label": "Official reading: OUs, security groups, and delegated administration",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/understanding-the-active-directory-logical-model"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/compare",
+    "label": "Official reading: AD DS, Microsoft Entra ID, and synchronised identities",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/entra/fundamentals/compare"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/active-directory-domain-services",
+    "label": "Official reading: AD DS domains, forests, and domain controllers",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3",
+    "label": "ETags and conditional requests",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
+    "label": "REST architectural constraints",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser",
+    "label": "Official reading: Locked, disabled, expired, and password-expired accounts",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser?view=windowsserver2025-ps"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview",
+    "label": "Official reading: Group Policy objects, links, and scope",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-groups",
+    "label": "Official reading: Group membership, scopes, and effective access",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration",
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-groups"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword",
+    "label": "Official reading: Password reset, unlock, and repeated lockouts",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2025-ps"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-authentication-overview",
+    "label": "Official reading: Kerberos, tickets, and time synchronisation",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-authentication-overview"
+  },
+  {
+    "url": "https://spec.openapis.org/oas/latest.html",
+    "label": "OpenAPI, schemas, and version compatibility",
+    "courses": [
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://spec.openapis.org/oas/latest.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/entra/identity/devices/concept-device-registration",
+    "label": "Official reading: Local, AD-joined, Entra-joined, and managed devices",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/entra/identity/devices/concept-device-registration"
+  },
+  {
+    "url": "https://spec.openapis.org/oas/v3.1.1.html",
+    "label": "OpenAPI 3.1.1",
+    "courses": [
+      "apis-and-integration",
+      "apis-and-integration",
+      "apis-and-integration"
+    ],
+    "status": 200,
+    "finalUrl": "https://spec.openapis.org/oas/v3.1.1.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/troubleshoot/troubleshooting-active-directory-replication-problems",
+    "label": "Official reading: Replication, logs, and when to escalate",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/troubleshoot/troubleshooting-active-directory-replication-problems"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/dns-and-ad-ds",
+    "label": "Official reading: AD DNS and domain-controller discovery",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/dns-and-ad-ds"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-guide",
+    "label": "Official reading: Backups, recovery ownership, and special directory roles",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-guide"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity",
+    "label": "Official reading: Cloud-only and synchronised user changes",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-userdevicesettings",
+    "label": "Official reading: MFA methods, recovery, and verified changes",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-userdevicesettings"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-identifiers",
+    "label": "Official reading: UPNs, account names, distinguished names, and SIDs",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-identifiers"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-user-mailboxes/manage-user-mailboxes",
+    "label": "Official reading: Separate mailbox, service, and Outlook client issues",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-user-mailboxes/manage-user-mailboxes"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users",
+    "label": "Official reading: Licences, service plans, and provisioning",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac",
+    "label": "Official reading: Delivery failures, message trace, and safe mail diagnostics",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/powershell/microsoftgraph/authentication-commands",
+    "label": "Official reading: Use current tools and verify session context",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/powershell/microsoftgraph/authentication-commands?view=graph-powershell-1.0"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee",
+    "label": "Official reading: Joiners, movers, leavers, and retained data",
+    "courses": [
+      "active-directory-administration",
+      "active-directory-administration",
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/identity/remove-former-employee?view=o365-worldwide"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles",
+    "label": "Official reading: Tenants, admin centres, and least-privileged roles",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/sharepoint/external-sharing-overview",
+    "label": "Official reading: SharePoint sites, sharing links, and external access",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/sharepoint/external-sharing-overview"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/purview/audit-search",
+    "label": "Official reading: Audit records, administrative scope, and approved changes",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/purview/audit-search"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/microsoftteams/teams-channels-overview",
+    "label": "Official reading: Teams membership, channels, and file storage",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoftteams/teams-channels-overview"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/entra/identity/users/licensing-groups-resolve-problems",
+    "label": "Official reading: Direct and group-based licensing evidence",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-group-licenses?view=o365-worldwide&preserve-view=true"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd",
+    "label": "Official reading: CMD syntax, help, current folders, and identity",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups",
+    "label": "Official reading: Mail aliases, distribution groups, and Microsoft 365 groups",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/identity/compare-groups?view=o365-worldwide"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins",
+    "label": "Official reading: Read sign-in logs and Conditional Access outcomes",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/findstr",
+    "label": "Official reading: Read files, locate commands, and interpret exit codes",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/findstr"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cd",
+    "label": "Official reading: Drives, absolute paths, and cd /d",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cd"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/echo",
+    "label": "Official reading: Batch files, comments, ECHO, and EXIT /B",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/echo"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/copy",
+    "label": "Official reading: Create, copy, move, rename, and delete",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/copy"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/set",
+    "label": "Official reading: SET, percent expansion, and inherited environments",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/set"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/for",
+    "label": "Official reading: FOR loops and percent signs",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/for"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-resource-mailboxes",
+    "label": "Official reading: Calendars, delegation, and room resources",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-resource-mailboxes"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/call",
+    "label": "Official reading: Batch arguments and CALL subroutines",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/call"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/setlocal",
+    "label": "Official reading: Parsed blocks and delayed expansion",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/setlocal"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes",
+    "label": "Official reading: Shared mailboxes: read access, Send As, and Send on Behalf",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes?view=o365-worldwide"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/if",
+    "label": "Official reading: IF, EXIST, DEFINED, and comparisons",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/if"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy",
+    "label": "Official reading: Robocopy, preview, and copy-result codes",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil",
+    "label": "Official reading: Read logs and preserve diagnostic evidence",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tasklist",
+    "label": "Official reading: Processes, services, identity, and elevation",
+    "courses": [
+      "windows-cmd-basics",
+      "windows-cmd-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tasklist"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/",
+    "label": "Official reading: Switches, routers, firewalls, and access points",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping",
+    "label": "Official reading: DNS, TCP/UDP ports, and application reachability",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup",
+    "label": "Official reading: VPN, DNS, TLS, authentication, and authorisation",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/onedrive/sync-process",
+    "label": "Official reading: OneDrive sync, local copies, deletion, and recovery",
+    "courses": [
+      "microsoft-365-administration",
+      "microsoft-365-administration"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/sharepoint/sync-process"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+    "label": "Official reading: IPv6, dual stack, and address families",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc8200.html"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc1122.html",
+    "label": "Official reading: Layers and the TCP/IP model",
+    "courses": [
+      "networking-basics",
+      "networking-basics",
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc1122.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig",
+    "label": "Official reading: IP addresses, subnet masks, gateways, and DHCP",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+    "label": "Official reading: IPv4 addresses, subnet masks, and CIDR prefixes",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc4632.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/vpn/vpn-routing",
+    "label": "Official reading: VPN routes, proxies, and split tunnelling",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/vpn/vpn-routing"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+    "label": "Official reading: DHCP leases and configuration ownership",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc2131.html"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tracert",
+    "label": "Official reading: Routes, traceroute, evidence, and escalation",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tracert"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+    "label": "Official reading: DNS resolvers, caching, and TTL",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc1034.html"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc1035.html",
+    "label": "Official reading: A, AAAA, CNAME, MX, TXT, and SRV records",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc1035.html"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+    "label": "Official reading: TCP, UDP, ICMP, and what each test proves",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc9293.html"
+  },
+  {
+    "url": "https://git-scm.com/book/en/v2",
+    "label": "Official reading: Working tree, staging, commits, and diffs",
+    "courses": [
+      "git-version-control",
+      "git-version-control",
+      "git-version-control",
+      "git-version-control",
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/book/en/v2"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-config",
+    "label": "Official reading: Repositories, .git, and author configuration",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-config"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-commit",
+    "label": "Official reading: Focused commits and useful messages",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-commit"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc1918.html",
+    "label": "Official reading: Private addresses, NAT, and public reachability",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc1918.html"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+    "label": "Official reading: TLS certificates and the intended endpoint",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc8446.html"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-pull",
+    "label": "Official reading: Tracking branches, fetch, pull, and divergence",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-pull"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-switch",
+    "label": "Official reading: HEAD, branches, and detached checkouts",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-switch"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc3393.html",
+    "label": "Official reading: Latency, throughput, bandwidth, loss, and jitter",
+    "courses": [
+      "networking-basics",
+      "networking-basics"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/rfc/rfc3393.html"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-revert",
+    "label": "Official reading: Restore, reset, and revert affect different things",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-revert"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-stash",
+    "label": "Official reading: Stashes and temporary work",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-stash"
+  },
+  {
+    "url": "https://git-scm.com/docs/gitcredentials",
+    "label": "Official reading: HTTPS, SSH, credential helpers, and permissions",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/gitcredentials"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-tag",
+    "label": "Official reading: Tags, commits, and release references",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-tag"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-cherry-pick",
+    "label": "Official reading: Cherry-picking a change and its dependencies",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-cherry-pick"
+  },
+  {
+    "url": "https://git-scm.com/docs/gitattributes",
+    "label": "Official reading: Ignore rules, attributes, and line endings",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/gitattributes"
+  },
+  {
+    "url": "https://git-scm.com/docs/git-rebase",
+    "label": "Official reading: Rebase, rewritten commits, and collaboration",
+    "courses": [
+      "git-version-control",
+      "git-version-control"
+    ],
+    "status": 200,
+    "finalUrl": "https://git-scm.com/docs/git-rebase"
+  },
+  {
+    "url": "https://www.shellcheck.net/",
+    "label": "Official reading: Error policies, pipefail, and ShellCheck",
+    "courses": [
+      "bash-scripting",
+      "bash-scripting"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.shellcheck.net/"
+  }
+]

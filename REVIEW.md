@@ -1,37 +1,45 @@
-# Library release review
+# Library review
 
-The library contains 15 courses and 431 lessons. The strict full-library run passed 1,811 execution checks and 116 course engine/metadata tests, plus three hub tests. Each lesson's example and solution executes, every unfinished starter is rejected, and standalone reference programs and authored wrong-answer regressions are checked. PowerShell uses native PowerShell 7; browser Python and SQLite activities use pinned Pyodide 0.27.7.
+The reviewed library contains **21 courses, 546 lessons, and 409 optional concept guides**. The full run passed 2,182 curriculum execution/case checks, 211 course engine/metadata tests, and three hub tests. Builds passed for all courses and the hub. [Recorded evidence](release-verification.json) · [Role coverage matrix](COVERAGE.md).
 
-## Adversarial findings addressed
+## Clarity and practical value
 
-- SQL execution now shares a statement parser between browser and automated checks. It handles quoted/commented semicolons, trigger bodies, and retaining the last query result in multi-statement work.
-- Transaction exercises inspect executed writes and transaction state. A no-op or writes followed by an unrelated empty transaction cannot satisfy the atomicity exercise.
-- Transfer constraints reject a NULL recipient, and bound-parameter exercises include non-numeric literal values.
-- Publication, audit protection, and incident evidence exercises reject missing flags, false flags, and misleading truthy strings.
-- PowerShell practice is explicitly local. Its browser output comparison does not claim to execute or prove the learner's script. Native checks independently run every authored example and solution, including WhatIf and module-loading regressions.
-- Shared UI checks cover saved progress validation, cancellation, stale worker messages, edited code invalidating a prior pass, quiz gating, and imported build assets. Answering a quiz preserves editor content and output.
-- Hub search accepts common spelling variants such as PowerBI/Power BI, filters courses by category, lists prerequisites, and exposes six suggested learning paths. Mobile hub and course layouts were inspected without horizontal overflow.
+Related methods and commands stay grouped around useful tasks. Python method-call mechanics are one practical lesson; individual methods do not each become lessons. Main explanations are at most 202 words, excluding code, optional labs, guides, and checks. Lessons link unfamiliar terms to our own focused guides with a concrete course example and primary documentation. Guides link back to their originating lesson.
 
-## Core concept review
+The hub has Learning paths and Categories. Its old topic-index section and topic chips were removed. Paths and practice-environment notices are collapsed until needed. Search finds lessons and concept guides. Every course page has a Learning hub link.
 
-Coverage includes SQL and schema design; execution, concurrency, recovery and availability; Python, PowerShell, OS/networking and Git; access and governance; troubleshooting and delivery; ingestion, medallion layers, dimensional models and SCD; batch/streaming and orchestration; analytics, statistics, Power Query and DAX; Terraform, Kubernetes, Helm and Argo; Spark, Delta and Databricks; and HTTP, REST, SOAP and reliable API clients.
+## Findings fixed during adversarial review
 
-The courses distinguish a snowflake schema from the Snowflake platform, dimension grain from table size, replication from backup, RPO from RTO, time travel from an independent backup, row context from filter context, and Argo CD from Argo Workflows. Vendor-specific SQL and distributed guarantees are labelled rather than inferred from SQLite or a small Python model.
+- Beginner arithmetic and string terminology now explains floor division, remainders, f-strings, quotes, indexes, slices, arguments, method receivers, chaining, returned values, and mutation. Input display separates the prompt, supplied value, and result; kilometer/meter examples use the requested spelling.
+- Guide navigation preserves edited code, input, exercise mode, and output. Acronym linking uses word boundaries and avoids linking arbitrary pieces of words. Definitions remain optional; long formula text wraps on mobile. A grid minimum-size issue and an overflowing spreadsheet formula were found and fixed by the page sweep.
+- Active Directory, Microsoft 365, CMD, networking, Bash, and Git are six independent courses. Their browser exercises check fictional cases; they do not pretend to execute platform commands. Changing a checked choice invalidates completion. Invalid and stale saved progress is rejected.
+- Only five genuine core gaps were added: UNION ALL duplicate semantics; views versus materialized results; spreadsheet relative/absolute/mixed references; cloud shared responsibility; and surviving capacity after a failure-domain loss. Existing Excel SUMIFS, lookup, and PivotTable coverage gained focused guides rather than duplicate lessons.
+- Native command checks exposed unhelpful help-only CMD batch examples and Windows path handling. CALL and delayed expansion now use actual small batch examples with explicit file/tool requirements.
+- Broken PowerShell, CDC, incident-response, OneDrive, and mailbox links were replaced with primary documentation. The Bash manual uses its maintainer’s published primary mirror.
+- Existing SQL parser, transaction, policy-evidence, worker cancellation, stale-message, storage-validation, edited-code, quiz-gating, and local PowerShell scope regressions remain covered.
 
-## Limits of verification
+## Verification performed
 
-Automated checks establish the stated sample contracts, not correctness of every possible learner program. Explanations and linked official references were reviewed, but this is not a guarantee that every statement will remain current indefinitely.
+All 546 lesson routes and 409 guide routes were opened in the local browser at 390px width. Their headings, practice controls or documentation/return links, hub links, and absence of page-level horizontal overflow passed. Another 84 home/course/reference/progress pages passed navigation/layout checks. This verifies rendering and controls, not every possible interaction.
 
-External Power BI DAX/M, PostgreSQL administration/procedure, cloud, Terraform, Kubernetes, Helm, Argo, and Databricks labs were not executed against those services. Browser activities are bounded local models, with tool requirements and platform limits stated in each external lab. No cloud infrastructure was provisioned by these checks.
+Representative interaction checks passed for Python execution, correct challenge acceptance, prompt/input/result ordering, preservation of code/input/output across guide visits, new-case wrong/correct choices, invalidation after a changed answer, completion, reload persistence, and direct concept search from the hub.
 
-Progress is browser-local and does not sync between devices. Browser execution needs the pinned runtime download. Course repositories include their checks and recorded verification results so later content changes can be rechecked.
+All 517 distinct primary-documentation URLs returned HTTP 200. All lessons have linked guides. The prose scan found no entries from the codespell typo dictionary; technical names and command syntax also received manual review. The source checks establish reachability, not future availability or every fragment identifier.
 
-## Published-site verification
+39 portable command examples passed isolated native checks: 17 Bash scripts, 10 CMD examples, and 12 read-only Git example sets. Browser Python/SQLite examples, solutions, unfinished starters, reference programs, and authored wrong-answer regressions run under pinned Pyodide 0.27.7. PowerShell curriculum checks execute separately in PowerShell 7. New case courses accept each correct choice and reject every alternative.
 
-All 16 repositories' GitHub Actions checks and Pages deployments succeeded. All 168 deployed static assets matched the checked local builds, allowing only line-ending differences. Every one of the 431 live lesson routes was opened in the browser and checked for its heading, exercise editor, worked solution, quiz choices, and completion control. No route failed those checks. This does not imply that every possible UI interaction or learner program was tested.
+## Core role coverage
 
-The live hub displayed all 15 course links, six paths, valid local progress, working category filters, and PowerBI/Power BI search matching. It reported no browser console errors in the final check.
+The [coverage matrix](COVERAGE.md) maps actual lesson links to DBA, data analyst, data engineer, DevOps, platform engineering, and IT support foundations. Coverage includes SQL/design; internals, concurrency, backup, recovery, availability, maintenance and capacity; ETL/ELT, CDC, orchestration, medallion, warehouse modelling and SCD; quality, batch/streaming, cloud formats/storage and cost; statistics, spreadsheets, Power BI, DAX and Power Query; networking, scripting and Git; governance, secrets, access and incident handling; Terraform, Kubernetes, Helm, Argo and delivery; Databricks, Spark, Delta and catalog governance; REST, SOAP and reliable API integration.
 
-The link audit checked 274 distinct primary reference URLs. Two outdated Git and Docker links were corrected, leaving 273 successful HTTP 200 responses. The canonical GNU Bash manual returned HTTP 403 to automated requests and remains explicitly unverified by that check.
+## Publication
 
-The recorded evidence is in [release-verification.json](release-verification.json). External vendor labs remain outside executed verification, as described above.
+The checked content is ready for publication. Live deployment and asset comparison are pending and will be recorded after the repositories publish.
+
+## Limits
+
+The exercise contracts and deliberately wrong examples are finite teaching checks. They do not prove arbitrary learner programs correct. Browser models do not establish real distributed guarantees or production performance.
+
+AD domains, Microsoft 365 tenants, Power BI DAX/M, cloud accounts, database clusters, Terraform, Kubernetes, Helm, Argo, Spark and Databricks external labs were not provisioned or executed against those services. Their requirements and vendor/tool boundaries are labelled in the lessons. No real accounts or infrastructure were administered by this review. PowerShell pasted-output matching is not proof of the learner’s script.
+
+Progress is browser-local and does not sync between devices. The pinned browser runtime needs an initial internet download. Documentation and vendor behaviour can change; repeat the included checks after edits.

@@ -1,0 +1,1580 @@
+[
+  {
+    "slug": "python-basics",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "beginner-lessons.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "automation-lessons.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "python-basics",
+    "file": "terminal-io.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powershell-basics",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "extra-lessons.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-basics",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-design",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "systems-and-tooling",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "architecture-lessons.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-engineering-basics",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "sql-performance-tuning",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "database-operations",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "security-and-governance",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "troubleshooting-and-delivery",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "extra-lessons.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-analysis-basics",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "powerbi-basics",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "extra-lessons.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "devops-platform-engineering",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "databricks-engineering",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "local-result.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "runner.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "python-worker.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "apis-and-integration",
+    "file": "sql-runtime.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "active-directory-administration",
+    "file": "scenario.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "scenario.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "microsoft-365-administration",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "scenario.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "windows-cmd-basics",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "networking-basics",
+    "file": "scenario.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "scenario.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "course.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "bash-scripting",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "concepts.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "curriculum.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "learning-notes.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "scenario.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-learning-hub",
+    "file": "favicon.svg",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-learning-hub",
+    "file": "catalog.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "git-version-control",
+    "file": "progress.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-learning-hub",
+    "file": "app.js",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-learning-hub",
+    "file": "index.html",
+    "status": 200,
+    "match": true
+  },
+  {
+    "slug": "data-learning-hub",
+    "file": "styles.css",
+    "status": 200,
+    "match": true
+  }
+]

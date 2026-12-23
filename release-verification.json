@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T13:41:49.507Z",
+  "checkedAt": "2026-12-23T13:47:16.169Z",
   "courses": 21,
   "lessonRoutes": 546,
   "conceptGuides": 409,
@@ -189,6 +189,201 @@
   },
   "externalPlatformLabsExecuted": false,
   "publication": {
-    "status": "pending"
+    "status": "passed",
+    "repositories": 22,
+    "liveAssets": {
+      "checked": 263,
+      "matched": 263
+    },
+    "deployments": [
+      {
+        "repository": "python-basics",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "9ce7242",
+        "run": 51346666692,
+        "url": "https://github.com/SnowWulf96/python-basics/actions/runs/51346666692"
+      },
+      {
+        "repository": "powershell-basics",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "8f44786",
+        "run": 51346674645,
+        "url": "https://github.com/SnowWulf96/powershell-basics/actions/runs/51346674645"
+      },
+      {
+        "repository": "sql-basics",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "759bae2",
+        "run": 51346682939,
+        "url": "https://github.com/SnowWulf96/sql-basics/actions/runs/51346682939"
+      },
+      {
+        "repository": "database-design",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "93c24e1",
+        "run": 51346692850,
+        "url": "https://github.com/SnowWulf96/database-design/actions/runs/51346692850"
+      },
+      {
+        "repository": "systems-and-tooling",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "84baa07",
+        "run": 51346702340,
+        "url": "https://github.com/SnowWulf96/systems-and-tooling/actions/runs/51346702340"
+      },
+      {
+        "repository": "data-engineering-basics",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "5a91b7e",
+        "run": 51346709497,
+        "url": "https://github.com/SnowWulf96/data-engineering-basics/actions/runs/51346709497"
+      },
+      {
+        "repository": "sql-performance-tuning",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "22b0327",
+        "run": 51346722370,
+        "url": "https://github.com/SnowWulf96/sql-performance-tuning/actions/runs/51346722370"
+      },
+      {
+        "repository": "database-operations",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "0f8181d",
+        "run": 51346730491,
+        "url": "https://github.com/SnowWulf96/database-operations/actions/runs/51346730491"
+      },
+      {
+        "repository": "security-and-governance",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "934162e",
+        "run": 51346736044,
+        "url": "https://github.com/SnowWulf96/security-and-governance/actions/runs/51346736044"
+      },
+      {
+        "repository": "troubleshooting-and-delivery",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "c9fa2fd",
+        "run": 51346752158,
+        "url": "https://github.com/SnowWulf96/troubleshooting-and-delivery/actions/runs/51346752158"
+      },
+      {
+        "repository": "data-analysis-basics",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "55e48af",
+        "run": 51346755254,
+        "url": "https://github.com/SnowWulf96/data-analysis-basics/actions/runs/51346755254"
+      },
+      {
+        "repository": "powerbi-basics",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "db26597",
+        "run": 51346768586,
+        "url": "https://github.com/SnowWulf96/powerbi-basics/actions/runs/51346768586"
+      },
+      {
+        "repository": "devops-platform-engineering",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "f785562",
+        "run": 51346774108,
+        "url": "https://github.com/SnowWulf96/devops-platform-engineering/actions/runs/51346774108"
+      },
+      {
+        "repository": "databricks-engineering",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "521ddc7",
+        "run": 51346781942,
+        "url": "https://github.com/SnowWulf96/databricks-engineering/actions/runs/51346781942"
+      },
+      {
+        "repository": "apis-and-integration",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "60afe0c",
+        "run": 51346791791,
+        "url": "https://github.com/SnowWulf96/apis-and-integration/actions/runs/51346791791"
+      },
+      {
+        "repository": "active-directory-administration",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "20a6a8b",
+        "run": 51346810358,
+        "url": "https://github.com/SnowWulf96/active-directory-administration/actions/runs/51346810358"
+      },
+      {
+        "repository": "microsoft-365-administration",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "24a111f",
+        "run": 51346818465,
+        "url": "https://github.com/SnowWulf96/microsoft-365-administration/actions/runs/51346818465"
+      },
+      {
+        "repository": "windows-cmd-basics",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "f0c25aa",
+        "run": 51346827699,
+        "url": "https://github.com/SnowWulf96/windows-cmd-basics/actions/runs/51346827699"
+      },
+      {
+        "repository": "networking-basics",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "3121362",
+        "run": 51346839831,
+        "url": "https://github.com/SnowWulf96/networking-basics/actions/runs/51346839831"
+      },
+      {
+        "repository": "bash-scripting",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "21db5b1",
+        "run": 51346847472,
+        "url": "https://github.com/SnowWulf96/bash-scripting/actions/runs/51346847472"
+      },
+      {
+        "repository": "git-version-control",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "784385a",
+        "run": 51346856341,
+        "url": "https://github.com/SnowWulf96/git-version-control/actions/runs/51346856341"
+      },
+      {
+        "repository": "data-learning-hub",
+        "status": "completed",
+        "conclusion": "success",
+        "revision": "509c56a",
+        "run": 51346856400,
+        "url": "https://github.com/SnowWulf96/data-learning-hub/actions/runs/51346856400"
+      }
+    ]
+  },
+  "desktopRouteSweep": {
+    "lessonRoutes": 546,
+    "conceptGuides": 409,
+    "status": "passed"
+  },
+  "liveBrowserRouteSweep": {
+    "courses": 21,
+    "lessonRoutes": 546,
+    "conceptGuides": 409,
+    "status": "passed",
+    "scope": "All live routes opened; heading, practice or reading/return links, hub link, no desktop overflow"
   }
 }

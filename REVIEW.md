@@ -34,7 +34,9 @@ The [coverage matrix](COVERAGE.md) maps actual lesson links to DBA, data analyst
 
 ## Publication
 
-The checked content is ready for publication. Live deployment and asset comparison are pending and will be recorded after the repositories publish.
+All 22 GitHub Actions check/Pages deployment runs succeeded. All 263 deployed static assets matched the checked builds, allowing only line-ending differences. The exact deployment revisions and run links are recorded in release-verification.json. A later documentation-only hub commit may follow this recorded release without changing the deployed site assets.
+
+The final live-browser sweep opened all 546 lesson routes and 409 concept-guide routes successfully. Headings, practice controls or documentation/return links, hub links, and desktop layout passed on every route. All routes also passed locally at the default desktop viewport and at 390px mobile width. The live hub's category filter and PowerBI/Power BI search variants passed.
 
 ## Limits
 
